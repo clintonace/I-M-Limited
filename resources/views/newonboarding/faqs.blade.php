@@ -14,12 +14,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">Frequently asked Questions
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">{{ __('Frequently asked Questions') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Your questions answered</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('Your questions answered') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                Africa is waiting for you, speak with our consultants and get started.</p>
+                                {{ __('Africa is waiting for you, speak with our consultants and get started.') }}</p>
                         </div>
                         {{-- <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a63" class="ui-cta-form-block w-form">
                             <form id="wf-form-Email-Form" name="wf-form-Email-Form" data-name="Email Form"
@@ -99,20 +99,18 @@
 
                             <div class="ui-common-div">
                                 <div data-w-id="aedcac68-4451-cfb1-ca74-728a8876ee13" style="opacity:0"
-                                    class="ui-small-paragraph ui-orange-color-text">FAQS</div>
+                                    class="ui-small-paragraph ui-orange-color-text">{{ __('FAQS') }}</div>
 
                                 <h2 data-w-id="8b977aa1-88c3-f58d-7f1b-2efc364f590c" style="opacity:0"
-                                    class="ui-faq-heading">Answers to common questions.</h2>
+                                    class="ui-faq-heading">{{ __('Answers to common questions.') }}</h2>
                             </div>
-                            <div id="google_translate_element" style="margin-left: 15px;"></div>
-
                             <div data-w-id="3c13078e-675e-de2e-8975-87f624b4be9a"
                                 style="opacity:0; margin-top: auto; align-self: flex-end;" class="ui-button-div">
 
                                 <a data-wf--ui-button--variant="base" href="#faq-8" id="faq-8-open"
                                     class="ui-button w-inline-block">
 
-                                    <div>Still have questions ?</div>
+                                    <div>{{ __('Still have questions ?') }}</div>
 
                                     <div class="ui-button-icon w-embed">
                                         <svg viewBox="0 0 18 18" fill="currentcolor"
@@ -136,7 +134,7 @@
                                             style="opacity:0"
                                             class="ui-faq-tab-detail-div w-inline-block w-tab-link w--current">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">What services does I&M provide?
+                                                <div class="ui-faq-tab-heading-text">{{ __('What services does I&M provide?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -146,20 +144,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M help international businesses
-                                                    access qualified African professionals and build flexible, scalable
-                                                    teams aligned with their operational needs. We provide talent
-                                                    acquisition, outsourcing for departments- like Engineering,
-                                                    Technology, Data Entry, AI development etc., building teams,
-                                                    business operations and project support services.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('I&M help international businesses access qualified African professionals and build flexible, scalable teams aligned with their operational needs. We provide talent acquisition, outsourcing for departments- like Engineering, Technology, Data Entry, AI development etc., building teams, business operations and project support services.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 2" data-w-id="21b84df0-4063-7636-20e8-3308ece23361"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">How can I&M help my company enter
-                                                    Africa?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('How can I&M help my company enter Africa?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -168,20 +160,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M supports companies seeking to
-                                                    establish or expand their presence in Africa by providing access to
-                                                    qualified local talent, technical expertise, operational support and
-                                                    relevant business networks. We can assist with talent sourcing, team
-                                                    setup, project execution and operational coordination, depending on
-                                                    the client's requirements.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __("I&M supports companies seeking to establish or expand their presence in Africa by providing access to qualified local talent, technical expertise, operational support and relevant business networks. We can assist with talent sourcing, team setup, project execution and operational coordination, depending on the client's requirements.") }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 3" data-w-id="50f81d83-12db-f0a3-a34c-775463e6873f"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Which industries do you recruit
-                                                    for?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Which industries do you recruit for?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -190,19 +176,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M supports recruitment across a
-                                                    range of technical and professional sectors, including engineering,
-                                                    technology, software development, AI, data, business operations and
-                                                    other specialized fields. Recruitment is based on the specific
-                                                    skills and workforce requirements of each client.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('I&M supports recruitment across a range of technical and professional sectors, including engineering, technology, software development, AI, data, business operations and other specialized fields. Recruitment is based on the specific skills and workforce requirements of each client.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 4" data-w-id="7732a049-f073-33d4-963c-ca829f346627"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M manage teams after
-                                                    recruitment?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M manage teams after recruitment?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -211,19 +192,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. Depending on the engagement
-                                                    model, I&M can provide ongoing team coordination, operational
-                                                    oversight, performance monitoring and client relationship support
-                                                    after talent placement. This enables clients to maintain a
-                                                    structured working relationship with their African teams while
-                                                    focusing on their core business.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. Depending on the engagement model, I&M can provide ongoing team coordination, operational oversight, performance monitoring and client relationship support after talent placement. This enables clients to maintain a structured working relationship with their African teams while focusing on their core business.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 5" data-w-id="3b054661-3d8c-ade1-3ef5-5b5d21ec6004"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M provide HR support?
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M provide HR support?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -233,19 +209,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. I&M can provide HR and
-                                                    people-management support as part of a managed team or outsourcing
-                                                    arrangement. Depending on the engagement, this may include
-                                                    onboarding coordination, employee documentation, workforce
-                                                    administration, performance support and other agreed HR-related
-                                                    services.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. I&M can provide HR and people-management support as part of a managed team or outsourcing arrangement. Depending on the engagement, this may include onboarding coordination, employee documentation, workforce administration, performance support and other agreed HR-related services.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 6" data-w-id="ff0afbd6-7d7c-6d31-dfc3-1a3c1298d933"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M provide workspace?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M provide workspace?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -254,17 +225,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. Where required, I&M can
-                                                    support clients with workspace and related operational
-                                                    infrastructure for teams based in Nigeria, subject to the size,
-                                                    location and requirements of the engagement.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. Where required, I&M can support clients with workspace and related operational infrastructure for teams based in Nigeria, subject to the size, location and requirements of the engagement.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 7" data-w-id="d6da806b-0b80-9e01-60d6-a0837ee4f5ba"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">How do I get started?
+                                                <div class="ui-faq-tab-heading-text">{{ __('How do I get started?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -274,12 +242,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Getting started is simple. Click
-                                                    “Book a Consultation” to select a convenient date and time for an
-                                                    initial discussion with the I&M team. During the consultation, we
-                                                    will understand your business needs, workforce or project
-                                                    requirements and determine the most suitable solution. We look
-                                                    forward to hearing from you.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Getting started is simple. Click “Book a Consultation” to select a convenient date and time for an initial discussion with the I&M team. During the consultation, we will understand your business needs, workforce or project requirements and determine the most suitable solution. We look forward to hearing from you.') }}</p>
                                             </div>
                                         </a>
 
@@ -287,7 +250,7 @@
                                             <div id="faq-8-toggle" class="ui-faq-tab-heading-div" role="button"
                                                 tabindex="0" aria-expanded="false" aria-controls="faq-8-panel"
                                                 style="cursor:pointer">
-                                                <div class="ui-faq-tab-heading-text">Still have a question? Ask us.
+                                                <div class="ui-faq-tab-heading-text">{{ __('Still have a question? Ask us.') }}
                                                 </div>
                                                 <div id="faq-8-icon" class="ui-faq-icon w-embed"
                                                     style="transition:transform 400ms ease"><svg viewBox="0 0 18 22"
@@ -308,20 +271,20 @@
                                                         autocomplete="off" style="display:none">
 
                                                     <input class="ui-cta-input w-input" type="email" name="email"
-                                                        value="{{ old('email') }}" placeholder="YOUR EMAIL ADDRESS"
+                                                        value="{{ old('email') }}" placeholder="{{ __('YOUR EMAIL ADDRESS') }}"
                                                         maxlength="255" required style="padding:14px 16px">
                                                     @error('email')
                                                         <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
                                                     @enderror
 
-                                                    <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="YOUR QUESTION"
+                                                    <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="{{ __('YOUR QUESTION') }}"
                                                         required style="height:auto;padding:14px 16px;resize:vertical">{{ old('message') }}</textarea>
                                                     @error('message')
                                                         <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
                                                     @enderror
 
                                                     <input type="submit" class="ui-button w-button"
-                                                        value="Send Question" style="align-self:flex-start">
+                                                        value="{{ __('Send Question') }}" style="align-self:flex-start">
                                                 </form>
                                             </div>
                                         </div>

@@ -14,12 +14,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">Book a Consultation
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">{{ __('Book a Consultation') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Welcome to I&M's Talent Network</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __("Welcome to I&M's Talent Network") }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                Africa is waiting for you, speak with our consultants and get started.</p>
+                                {{ __('Africa is waiting for you, speak with our consultants and get started.') }}</p>
                         </div>
                         {{-- <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a63" class="ui-cta-form-block w-form">
                             <form id="wf-form-Email-Form" name="wf-form-Email-Form" data-name="Email Form"
@@ -51,9 +51,9 @@
                             <div class="ui-contact-wrapper-div">
                                 <div data-w-id="0618073a-11e3-4c98-ced6-4d6913b06b90" style="opacity:0"
                                     class="ui-common-div">
-                                    <div class="ui-small-paragraph ui-orange-color-text">Book a meeting</div>
-                                    <h2 class="ui-contact-heading">Expand into Africa flow</h2>
-                                    <p class="ui-small-paragraph ui-contact-paragraph">Welcome to I&M's Talent Network.<br /><br />Every day, 9 AM–8 PM </p>
+                                    <div class="ui-small-paragraph ui-orange-color-text">{{ __('Book a meeting') }}</div>
+                                    <h2 class="ui-contact-heading">{{ __('Expand into Africa flow') }}</h2>
+                                    <p class="ui-small-paragraph ui-contact-paragraph">{{ __("Welcome to I&M's Talent Network.") }}<br /><br />{{ __('Every day, 9 AM–8 PM') }} </p>
                                 </div>
                                 <div data-w-id="cda9e9df-2475-7b5c-faad-acfcad7beff8" style="opacity:0"
                                     class="ui-contact-detail-div">
@@ -66,9 +66,9 @@
                                                         fill="white" />
                                                 </svg></div>
                                         </div>
-                                        <div class="ui-small-paragraph ui-contact-info-text">Phone support hours:
+                                        <div class="ui-small-paragraph ui-contact-info-text">{{ __('Phone support hours:') }}
                                         </div>
-                                        <div class="ui-paragraph">Toll-free: (123) 123-4567</div>
+                                        <div class="ui-paragraph">{{ __('Toll-free:') }} (123) 123-4567</div>
                                     </div>
                                     <div class="ui-contact-info-div">
                                         <div class="ui-contact-icon-box">
@@ -79,10 +79,9 @@
                                                         fill="white" />
                                                 </svg></div>
                                         </div>
-                                        <div class="ui-small-paragraph ui-contact-info-text">Replies within 2 business
-                                            days:
+                                        <div class="ui-small-paragraph ui-contact-info-text">{{ __('Replies within 2 business days:') }}
                                         </div>
-                                        <div class="ui-paragraph">Email Us at: hr@iandmlimited.com</div>
+                                        <div class="ui-paragraph">{{ __('Email Us at:') }} hr@iandmlimited.com</div>
                                     </div>
                                 </div>
                             </div>
@@ -156,21 +155,21 @@
                         <div>
                             <p
                                 style="margin: 0 0 10px; color: #ff7a00; font-size: 11px; font-weight: 700; letter-spacing: 2px;">
-                                BOOK A MEETING
+                                {{ __('BOOK A MEETING') }}
                             </p>
 
                             <h3
                                 style="margin: 0 0 10px; color: #ffffff; font-size: 28px; font-weight: 600; line-height: 1.2;">
-                                Let's talk business.
+                                {{ __("Let's talk business.") }}
                             </h3>
 
                             <p id="bookingModalDescription"
                                 style="margin: 0; color: #a3a3a3; font-size: 14px; line-height: 1.6;">
-                                Tell us a little about yourself and choose a convenient meeting time.
+                                {{ __('Tell us a little about yourself and choose a convenient meeting time.') }}
                             </p>
                         </div>
 
-                        <button type="button" id="closeBookingModal" aria-label="Close modal"
+                        <button type="button" id="closeBookingModal" aria-label="{{ __('Close modal') }}"
                             style="display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 36px; height: 36px; border: 1px solid #333333; border-radius: 10px; background: #171717; color: #ffffff; font-size: 22px; cursor: pointer;">
                             &times;
                         </button>
@@ -193,7 +192,7 @@
                             <div style="grid-column: 1 / -1;">
                                 <label for="bookingEmail"
                                     style="display: block; margin-bottom: 8px; color: #d4d4d4; font-size: 13px;">
-                                    Email address
+                                    {{ __('Email address') }}
                                 </label>
 
                                 <input type="email" id="bookingEmail" name="email"
@@ -204,23 +203,23 @@
                             <div style="grid-column: 1 / -1;">
                                 <label for="bookingSlot"
                                     style="display: block; margin-bottom: 8px; color: #d4d4d4; font-size: 13px;">
-                                    Meeting time
+                                    {{ __('Meeting time') }}
                                 </label>
 
                                 <select id="bookingSlot" required
                                     style="width: 100%; height: 46px; padding: 0 14px; box-sizing: border-box; border: 1px solid #333; border-radius: 8px; background: #141414; color: #fff;">
-                                    <option value="">Choose a time slot</option>
+                                    <option value="">{{ __('Choose a time slot') }}</option>
                                 </select>
                             </div>
 
                             <div style="grid-column: 1 / -1;">
                                 <label for="bookingMessage"
                                     style="display: block; margin-bottom: 8px; color: #d4d4d4; font-size: 13px;">
-                                    What would you like to discuss?
+                                    {{ __('What would you like to discuss?') }}
                                 </label>
 
                                 <textarea id="bookingMessage" name="notes" rows="3"
-                                    placeholder="Tell us briefly about your meeting..."
+                                    placeholder="{{ __('Tell us briefly about your meeting...') }}"
                                     style="width: 100%; min-height: 90px; padding: 12px 14px; box-sizing: border-box; border: 1px solid #333; border-radius: 8px; background: #141414; color: #fff; resize: vertical;"></textarea>
                             </div>
 
@@ -228,11 +227,11 @@
 
                         <button type="submit"
                             style="width: 100%; height: 48px; margin-top: 24px; border: none; border-radius: 8px; background: #ff7a00; color: #000; font-size: 13px; font-weight: 700; letter-spacing: 1px; cursor: pointer;">
-                            REQUEST A MEETING <span style="margin-left: 8px;">&#8594;</span>
+                            {{ __('REQUEST A MEETING') }} <span style="margin-left: 8px;">&#8594;</span>
                         </button>
 
                         <p style="margin: 14px 0 0; text-align: center; color: #737373; font-size: 12px;">
-                            Your information will only be used to arrange your meeting.
+                            {{ __('Your information will only be used to arrange your meeting.') }}
                         </p>
                     </form>
 
@@ -636,7 +635,7 @@
                     bookingScheduleId.value = "";
                     startTimeInput.value = "";
                     endTimeInput.value = "";
-                    slotSelect.innerHTML = '<option value="">Choose a time slot</option>';
+                    slotSelect.innerHTML = '<option value="">' + @json(__('Choose a time slot')) + '</option>';
 
                     // Build all slots for the day
                     const allSlots = daySchedules.flatMap(schedule => generateSlots(schedule));
@@ -672,7 +671,7 @@
 
                     if (description) {
                         description.textContent =
-                            `Choose your preferred meeting time for ${date}.`;
+                            @json(__('Choose your preferred meeting time for :date.')).replace(':date', date);
                     }
 
                     modal.style.display = "flex";
@@ -688,9 +687,9 @@
                     },
 
                     buttonText: {
-                        month: "Month",
-                        week: "Week",
-                        day: "Day"
+                        month: @json(__('Month')),
+                        week: @json(__('Week')),
+                        day: @json(__('Day'))
                     },
 
                     validRange: {

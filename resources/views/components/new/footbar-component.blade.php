@@ -13,25 +13,25 @@
 
                 <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45ca2" class="ui-footer-detail-div">
                     <div class="ui-footer-div">
-                        <div class="ui-small-paragraph ui-footer-title">utility</div>
+                        <div class="ui-small-paragraph ui-footer-title">{{ __('utility') }}</div>
                         <div class="ui-footer-link-div">
                                 
                                 <a href="{{route('new.aboutus')}}"
-                                class="ui-small-paragraph ui-footer-text">About us</a>
+                                class="ui-small-paragraph ui-footer-text">{{ __('About us') }}</a>
                                 
                                 <a href="{{route('new.services')}}"
-                                class="ui-small-paragraph ui-footer-text">Services</a>
+                                class="ui-small-paragraph ui-footer-text">{{ __('Services') }}</a>
                                 
                                 <a href="{{route('new.faqs')}}"
-                                class="ui-small-paragraph ui-footer-text">FAQs</a>
+                                class="ui-small-paragraph ui-footer-text">{{ __('FAQs') }}</a>
                                 
                                 <a href="{{route('new.how-it-works')}}"
-                                class="ui-small-paragraph ui-footer-text">How it works</a>
+                                class="ui-small-paragraph ui-footer-text">{{ __('How it works') }}</a>
                             
                             </div>
                     </div>
                     <div class="ui-footer-div">
-                        <div class="ui-small-paragraph ui-footer-title">follow us</div>
+                        <div class="ui-small-paragraph ui-footer-title">{{ __('follow us') }}</div>
                         <div class="ui-footer-link-div">
                             
                                 <a href="https://www.instagram.com/iandmlimited?dlrf=MTZsbXM1aXg5c21o" target="_blank"
@@ -52,7 +52,7 @@
                 </div>
                 <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cbb" class="ui-footer-button-div"><a
                         data-wf--ui-button--variant="base" href="{{route('new.book_a_call')}}" class="ui-button w-inline-block">
-                        <div>Book  a call</div>
+                        <div>{{ __('Book a call') }}</div>
                         <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                 xmlns="http://www.w3.org/2000/svg">
                                 <path
@@ -74,13 +74,12 @@
             </div>
             <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cbf" class="ui-footer-line-div"></div>
             <div class="ui-footer-wrapper-div ui-center">
-                <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cc1" class="ui-small-paragraph ui-footer-text">©
-                    2026 copyright. All rights reserved.</div>
+                <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cc1" class="ui-small-paragraph ui-footer-text">© {{ date('Y') }} {{ __('copyright. All rights reserved.') }}</div>
                 <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cc3" class="ui-small-paragraph ui-footer-text">
-                    Powered by <a href="https://www.iandmlimited.com" target="_blank"
+                    {{ __('Powered by') }} <a href="https://www.iandmlimited.com" target="_blank"
                         class="ui-small-paragraph ui-footer-text">I&M Limited</a></div>
                 <div data-w-id="6753abf9-4b91-8ca4-1559-46412bf45cc7" class="ui-footer-copyright-div">
-                    <div class="ui-small-paragraph ui-footer-text">Design &amp; Developed by</div><a
+                    <div class="ui-small-paragraph ui-footer-text">{{ __('Design & Developed by') }}</div><a
                         href="https://www.iandmlimited.com" target="_blank"
                         class="ui-footer-copyright-link-div w-inline-block"><img src="/newonboarding/logos/white.png"
                             loading="lazy" alt="Logo" class="ui-logo"
@@ -93,87 +92,23 @@
 
 
 <script>
-    document.getElementById('languageToggle').addEventListener('click', function () {
-        document.getElementById('languageDropdown')
-            .classList.toggle('show');
-    });
+    // Open/close the language switcher in the navbar
+    (function () {
+        var toggle = document.getElementById('languageToggle');
+        var dropdown = document.getElementById('languageDropdown');
 
-    function googleTranslateInit() {
-        new google.translate.TranslateElement({
-            pageLanguage: 'en',
-            includedLanguages: 'en,fr,de,es',
-            autoDisplay: false
-        }, 'google_translate_element');
-    }
-
-    function changeLanguage(lang) {
-        const select = document.querySelector('.goog-te-combo');
-
-        if (!select) {
-            console.warn('Google Translate is not ready yet.');
+        if (!toggle || !dropdown) {
             return;
         }
 
-        select.value = lang;
-        select.dispatchEvent(new Event('change'));
-
-        const labels = {
-            en: 'EN',
-            fr: 'FR',
-            de: 'DE',
-            es: 'ES'
-        };
-
-        document.getElementById('currentLanguage').textContent =
-            labels[lang] || lang.toUpperCase();
-
-        document.getElementById('languageDropdown')
-            .classList.remove('show');
-    }
-
-    document.addEventListener('click', function (event) {
-        if (!event.target.closest('.language-switcher')) {
-            document.getElementById('languageDropdown')
-                .classList.remove('show');
-        }
-    });
-</script>
-
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateInit"></script>
-
-<script>
-(function () {
-    function hideGoogleBanner() {
-        document.querySelectorAll(
-            'iframe.goog-te-banner-frame, ' +
-            '.goog-te-banner-frame, ' +
-            '.VIpgJd-ZVi9od-ORHb-OEVmcd'
-        ).forEach(function (element) {
-            element.style.setProperty('display', 'none', 'important');
-            element.style.setProperty('visibility', 'hidden', 'important');
-            element.style.setProperty('height', '0', 'important');
+        toggle.addEventListener('click', function () {
+            dropdown.classList.toggle('show');
         });
 
-        document.documentElement.style.setProperty('top', '0', 'important');
-        document.body.style.setProperty('top', '0', 'important');
-        document.body.style.setProperty('margin-top', '0', 'important');
-    }
-
-    hideGoogleBanner();
-
-    new MutationObserver(hideGoogleBanner).observe(
-        document.documentElement,
-        {
-            childList: true,
-            subtree: true,
-            attributes: true,
-            attributeFilter: ['style', 'class']
-        }
-    );
-})();
+        document.addEventListener('click', function (event) {
+            if (!event.target.closest('.language-switcher')) {
+                dropdown.classList.remove('show');
+            }
+        });
+    })();
 </script>
-```
-
-
-
-

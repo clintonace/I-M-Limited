@@ -7,21 +7,20 @@
                         <div class="ui-common-div">
                             <div data-w-id="8385274c-612b-8bce-36c7-009095181dea"
                                 style="opacity:0;filter:blur(5px);-webkit-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
-                                class="ui-small-paragraph ui-hero-sub-heading">For Consultants, Talents &amp; Experts
+                                class="ui-small-paragraph ui-hero-sub-heading">{{ __('For Consultants, Talents & Experts') }}
                             </div>
                             <h1 data-w-id="af819479-cb00-368e-ee08-390a8307cfda"
                                 style="opacity:0;-webkit-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);filter:blur(5px)"
-                                class="ui-hero-heading">Expand into Africa with I&M</h1>
+                                class="ui-hero-heading">{{ __('Expand into Africa with I&M') }}</h1>
                             <p data-w-id="1e2234b3-6864-ca83-3294-fc51b985fa3f"
                                 style="opacity:0;filter:blur(5px);-webkit-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"
-                                class="ui-small-paragraph ui-hero-paragraph">Access African talent, build teams and
-                                establish the local support your business needs to operate successfully in Africa.</p>
+                                class="ui-small-paragraph ui-hero-paragraph">{{ __('Access African talent, build teams and establish the local support your business needs to operate successfully in Africa.') }}</p>
                         </div>
                         <div data-w-id="6b5727f3-21e3-ae21-6b40-fb8aef4ea199"
                             style="opacity:0;-webkit-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 32px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);filter:blur(5px)"
                             class="ui-button-div"><a data-wf--ui-button--variant="base"
                                 href="{{ route('new.book_a_call') }}" class="ui-button w-inline-block">
-                                <div>Book  a  call, Start Your Expansion
+                                <div>{{ __('Book a call, Start Your Expansion') }}
 
                                 </div>
                                 <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
@@ -34,7 +33,7 @@
 
                             <a data-wf--ui-button--variant="dark-button" href="{{ route('new.services') }}"
                                 class="ui-button w-variant-4e9afd4f-476d-d61c-257a-41833666d6a1 w-inline-block">
-                                <div>Learn more</div>
+                                <div>{{ __('Learn more') }}</div>
                                 <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                         xmlns="http://www.w3.org/2000/svg">
                                         <path
@@ -60,14 +59,14 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-client-logo-wrapper">
                         <div data-w-id="f8e8ee26-65fc-97ff-3b30-3209fab19a4d" style="opacity:0"
-                            class="ui-small-paragraph ui-client-logo-text">Trusted by founders, leaders, and teams at:
+                            class="ui-small-paragraph ui-client-logo-text">{{ __('Trusted by founders, leaders, and teams at:') }}
                         </div>
                         <div data-w-id="3645273a-93c1-9483-53b6-ba5c9a69855b" style="opacity:0"
                             class="ui-client-logo-image-wrapper"><img src="/newonboarding/logos/d&m.png" loading="lazy"
-                                alt="Client Logo" class="ui-client-logo-image"
+                                alt="{{ __('Client Logo') }}" class="ui-client-logo-image"
                                 style="width: 100px; height: auto; max-height: 40px; object-fit: contain;" />
                             <div class="ui-client-logo-divider"></div><img src="/newonboarding/logos/drotax.png"
-                                loading="lazy" alt="Client Logo" class="ui-client-logo-image"
+                                loading="lazy" alt="{{ __('Client Logo') }}" class="ui-client-logo-image"
                                 style="width: 100px; height: auto; max-height: 40px; object-fit: contain; background: white; " />
 
                         </div>
@@ -80,72 +79,65 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div">
                         <div data-w-id="20d2ff2f-4de7-4fae-8d63-89bd8095befc" style="opacity:0"
-                            class="ui-small-paragraph ui-orange-color-text">For companies</div>
+                            class="ui-small-paragraph ui-orange-color-text">{{ __('For companies') }}</div>
                         <h2 data-w-id="396e1b92-7c5b-ff95-0f46-f30921a874d1" style="opacity:0" class="ui-step-heading">
-                            Build Your Global Team With Confidence..</h2>
+                            {{ __('Build Your Global Team With Confidence..') }}</h2>
                     </div>
                     <div data-w-id="92dbff0d-5ce6-8eb0-ef3c-1c37c778841a" class="w-layout-grid ui-step-grid">
                         <div data-w-id="fcda76c2-7102-d7b6-9d1c-7c57626a2874" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="18c01609-e522-89f2-5b84-20b700cc3ab0"
-                                        class="ui-paragraph ui-step-count-text">STEP 01</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 01') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ddeae719-eb54-3806-b8a0-9d220fea74bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Quick Intro Call</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We understand your current offer,
-                                    challenges, and goals. No pitch, just clarity.</p>
+                                <h3 class="ui-h4-heading">{{ __('Quick Intro Call') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We understand your current offer, challenges, and goals. No pitch, just clarity.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b6" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b9"
-                                        class="ui-paragraph ui-step-count-text">STEP 02</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 02') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Audit &amp; Roadmap</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We review your offers, pricing,
-                                    website, and
-                                    client journey, then design a practical plan.</p>
+                                <h3 class="ui-h4-heading">{{ __('Audit & Roadmap') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We review your offers, pricing, website, and client journey, then design a practical plan.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20156" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20159"
-                                        class="ui-paragraph ui-step-count-text">STEP 03</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 03') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd2015c" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Tailored Solutions</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Our audit, we customize strategies to
-                                    align
-                                    with your objectives and market needs.</p>
+                                <h3 class="ui-h4-heading">{{ __('Tailored Solutions') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Our audit, we customize strategies to align with your objectives and market needs.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348cde" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce1"
-                                        class="ui-paragraph ui-step-count-text">STEP 04</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 04') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce4" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Review &amp; Next Steps</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We capture wins, systemize what works,
-                                    and
-                                    decide if continued advisory makes sense.</p>
+                                <h3 class="ui-h4-heading">{{ __('Review & Next Steps') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We capture wins, systemize what works, and decide if continued advisory makes sense.') }}</p>
                             </div>
                         </div>
                     </div>
@@ -157,10 +149,9 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div ui-center">
                         <h2 data-w-id="e20e8425-5d7e-567c-a084-29472ebbb681" style="opacity:0"
-                            class="ui-who-we-help-heading">For Talents</h2>
+                            class="ui-who-we-help-heading">{{ __('For Talents') }}</h2>
                         <p data-w-id="c4eae758-2210-69fc-77e5-69f0111787f3" style="opacity:0"
-                            class="ui-small-paragraph ui-who-we-help-paragraph">Streamline your job search journey with
-                            our simple and efficient process tailored to your needs and experience.</p>
+                            class="ui-small-paragraph ui-who-we-help-paragraph">{{ __('Streamline your job search journey with our simple and efficient process tailored to your needs and experience.') }}</p>
                     </div>
                     <div class="w-layout-grid ui-who-we-help-grid">
                         <div data-w-id="d33d2a28-60fa-1b5f-fce8-9c57627454f8" style="opacity:0"
@@ -169,9 +160,8 @@
                                 <div class="ui-who-we-help-icon w-embed">
                                     <i class="fas fa-user-plus" style="font-size: 28px; color: white;"></i>
                                 </div>
-                                <h3 class="ui-h4-heading">Register with us</h3>
-                                <p class="ui-small-paragraph">Sign up to access a global network of talented
-                                    professionals and employers.</p>
+                                <h3 class="ui-h4-heading">{{ __('Register with us') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Sign up to access a global network of talented professionals and employers.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="cae166b3-b3f0-b950-6cb1-6acd5ddef6f0" style="opacity:0"
@@ -179,9 +169,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-id-card"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Create your profile</h3>
-                                <p class="ui-small-paragraph">Showcase your skills, experience, or company needs to
-                                    stand out to the right audience.</p>
+                                <h3 class="ui-h4-heading">{{ __('Create your profile') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Showcase your skills, experience, or company needs to stand out to the right audience.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -189,9 +178,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-file-upload"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Upload your resume</h3>
-                                <p class="ui-small-paragraph">Upload your resume or job details to simplify connections
-                                    with the perfect candidates or roles.</p>
+                                <h3 class="ui-h4-heading">{{ __('Upload your resume') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Upload your resume or job details to simplify connections with the perfect candidates or roles.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -199,9 +187,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-mug-hot"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Now Take a Rest</h3>
-                                <p class="ui-small-paragraph">Leave the rest to us! Sit back as we match talent and
-                                    opportunities seamlessly.</p>
+                                <h3 class="ui-h4-heading">{{ __('Now Take a Rest') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Leave the rest to us! Sit back as we match talent and opportunities seamlessly.') }}</p>
                             </div>
                         </div>
                     </div>
@@ -210,7 +197,7 @@
 
                         <a data-wf--ui-button--variant="white-button" href="{{ route('register') }}"
                             class="ui-button w-variant-af344089-583b-0e21-33a0-1a8ce564655b w-inline-block">
-                            <div>Sign-up </div>
+                            <div>{{ __('Sign-up') }} </div>
                             <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -221,7 +208,7 @@
 
                         <a data-wf--ui-button--variant="dark-button" href="{{ route('login') }}"
                             class="ui-button w-variant-4e9afd4f-476d-d61c-257a-41833666d6a1 w-inline-block">
-                            <div>Login</div>
+                            <div>{{ __('Login') }}</div>
                             <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -241,23 +228,23 @@
                         <div id="w-node-db74d534-4094-7077-e249-d3b81af8774f-95272b21" class="ui-approach-div">
                             <div class="ui-approach-image-wrapper"><img src="/newonboarding/images/_BTP4081.jpg"
                                     loading="lazy" style="opacity:0" data-w-id="29f918c2-067c-536c-0c30-84b8678884e9"
-                                    alt="Approach Image" class="ui-approach-image" /></div>
+                                    alt="{{ __('Approach Image') }}" class="ui-approach-image" /></div>
                         </div>
                         <div class="ui-approach-div">
                             <div class="ui-approach-card">
                                 <div class="ui-approach-wrapper-div">
                                     <div class="ui-common-div">
                                         <div data-w-id="1d720de0-6eca-6ce7-fadd-3cf97b3be711" style="opacity:0"
-                                            class="ui-small-paragraph ui-orange-color-text">Why I&M ?</div>
+                                            class="ui-small-paragraph ui-orange-color-text">{{ __('Why I&M ?') }}</div>
                                         <h2 data-w-id="b06189b2-f862-a333-4e77-f3499d9e3f72" style="opacity:0"
-                                            class="ui-approach-heading">Reliable Talent. Reliable Systems.
+                                            class="ui-approach-heading">{{ __('Reliable Talent. Reliable Systems.') }}
                                         </h2>
                                     </div>
                                     <div data-w-id="59d8c6a0-f715-a6d8-217d-0eadaead8990" style="opacity:0"
                                         class="ui-button-div"><a data-wf--ui-button--variant="white-button"
                                             href="{{ route('new.book_a_call') }}"
                                             class="ui-button w-variant-af344089-583b-0e21-33a0-1a8ce564655b w-inline-block">
-                                            <div>Book  a call</div>
+                                            <div>{{ __('Book a call') }}</div>
                                             <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18"
                                                     fill="currentcolor" xmlns="http://www.w3.org/2000/svg">
                                                     <path
@@ -272,7 +259,7 @@
                                             data-w-id="6c8a9112-a453-f34f-e62f-f6bf9a59a344" style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link w--current">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">Pre-Vetted Professionals
+                                                <div class="ui-capability-tab-heading-text">{{ __('Pre-Vetted Professionals') }}
                                                 </div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -282,15 +269,13 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">No guesswork. We
-                                                    handpick and vet high-performing African professionals ready to
-                                                    deliver from day one.</p>
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('No guesswork. We handpick and vet high-performing African professionals ready to deliver from day one.') }}</p>
                                             </div>
                                         </a><a data-w-tab="Tab 2" data-w-id="6c8a9112-a453-f34f-e62f-f6bf9a59a34a"
                                             style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">Fully Managed Teams</div>
+                                                <div class="ui-capability-tab-heading-text">{{ __('Fully Managed Teams') }}</div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -299,8 +284,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">We assemble, manage,
-                                                    and support teams so you can focus on results — not admin.
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('We assemble, manage, and support teams so you can focus on results — not admin.') }}
                                                 </p>
                                             </div>
                                         </a>
@@ -308,7 +292,7 @@
                                             style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">Structured Onboarding</div>
+                                                <div class="ui-capability-tab-heading-text">{{ __('Structured Onboarding') }}</div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -317,9 +301,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">Clear processes,
-                                                    defined expectations, and supervision ensure every hire hits the
-                                                    ground running.</p>
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('Clear processes, defined expectations, and supervision ensure every hire hits the ground running.') }}</p>
                                             </div>
                                         </a>
 
@@ -327,7 +309,7 @@
                                             style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">Secure Physical Workspaces
+                                                <div class="ui-capability-tab-heading-text">{{ __('Secure Physical Workspaces') }}
                                                 </div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -337,8 +319,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">Sensitive tools and
-                                                    workflows stay protected in secure operational environments.</p>
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('Sensitive tools and workflows stay protected in secure operational environments.') }}</p>
                                             </div>
                                         </a>
 
@@ -346,7 +327,7 @@
                                             style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">Compliance & Transparency
+                                                <div class="ui-capability-tab-heading-text">{{ __('Compliance & Transparency') }}
                                                 </div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -356,8 +337,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">Employment, payroll,
-                                                    and operations handled correctly with full visibility.</p>
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('Employment, payroll, and operations handled correctly with full visibility.') }}</p>
                                             </div>
                                         </a>
 
@@ -365,8 +345,7 @@
                                             style="opacity:0"
                                             class="ui-approach-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-approach-heading-div">
-                                                <div class="ui-capability-tab-heading-text">One Ecosystem. Zero
-                                                    Headaches.</div>
+                                                <div class="ui-capability-tab-heading-text">{{ __('One Ecosystem. Zero Headaches.') }}</div>
                                                 <div class="ui-approach-icon w-embed"><svg viewBox="0 0 18 18"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -375,8 +354,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-capability-tab-info-div">
-                                                <p class="ui-small-paragraph ui-approach-tab-text">We manage the teams
-                                                    behind your success — end to end.</p>
+                                                <p class="ui-small-paragraph ui-approach-tab-text">{{ __('We manage the teams behind your success — end to end.') }}</p>
                                             </div>
                                         </a>
 
@@ -401,31 +379,30 @@
                     <div class="ui-common-div ui-center">
                         <h2 data-w-id="f7028ecb-5fc3-6e4b-df5a-e69e6f7625b7" style="opacity:0"
                             class="ui-feature-heading">
-                            The Future of Work Powered by African Talent.</h2>
+                            {{ __('The Future of Work Powered by African Talent.') }}</h2>
                         <p data-w-id="66d6136d-64a6-c038-4f74-d1ed93f5b873" style="opacity:0"
-                            class="ui-small-paragraph ui-feature-paragraph">I&M Limited: Redefining how global
-                            organizations discover, build, and work with exceptional talent across borders.</p>
+                            class="ui-small-paragraph ui-feature-paragraph">{{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders.') }}</p>
                     </div>
                     <div data-current="Tab 1" data-easing="ease" data-duration-in="300" data-duration-out="100"
                         class="ui-feature-tabs w-tabs">
                         <div data-w-id="9175098d-d0ac-7670-bd40-a73a414c1e76" style="opacity:0"
                             class="ui-feature-tabs-menu w-tab-menu"><a data-w-tab="Tab 1"
                                 class="ui-feature-tab-link w-inline-block w-tab-link w--current">
-                                <div>Who we are</div>
+                                <div>{{ __('Who we are') }}</div>
                             </a><a data-w-tab="Tab 2" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Story</div>
+                                <div>{{ __('Our Story') }}</div>
                             </a>
                             <a data-w-tab="Tab 3" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Footprint.</div>
+                                <div>{{ __('Our Footprint.') }}</div>
                             </a>
                             <a data-w-tab="Tab 4" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Purpose.</div>
+                                <div>{{ __('Our Purpose.') }}</div>
                             </a>
                             <a data-w-tab="Tab 5" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Vision.</div>
+                                <div>{{ __('Our Vision.') }}</div>
                             </a>
                             <a data-w-tab="Tab 6" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Values.</div>
+                                <div>{{ __('Our Values.') }}</div>
                             </a>
                         </div>
                         <div class="ui-feature-tabs-content w-tab-content">
@@ -434,7 +411,7 @@
                                     <div id="w-node-_2c82388c-6e27-3cc8-b5ad-1e310139cdae-95272b21"
                                         class="ui-feature-div">
                                         <div class="ui-feature-image-wrapper"><img style="opacity:0"
-                                                data-w-id="20236e0e-c5aa-4556-8651-34cb4d9cf13a" alt="Feature Image"
+                                                data-w-id="20236e0e-c5aa-4556-8651-34cb4d9cf13a" alt="{{ __('Feature Image') }}"
                                                 src="/newonboarding/images/_BTP4067.jpg" loading="lazy"
                                                 class="ui-feature-image" /></div>
                                     </div>
@@ -443,20 +420,13 @@
                                             <div class="ui-common-div">
                                                 <div data-w-id="3dbec8e4-cafc-e5d6-6337-729b8dff5e4c"
                                                     style="opacity:0" class="ui-small-paragraph ui-orange-color-text">
-                                                    Who we are ?</div>
+                                                    {{ __('Who we are ?') }}</div>
                                                 <h3 data-w-id="485dfd72-833a-f3de-b133-0950811c3f24"
                                                     style="opacity:0">
-                                                    We are Africa's talent and workforce operations company.</h3>
+                                                    {{ __("We are Africa's talent and workforce operations company.") }}</h3>
                                                 <p data-w-id="1725c29b-7317-8e4e-7591-74b4b8634c2f" style="opacity:0"
                                                     class="ui-small-paragraph">
-                                                    We are a talent and workforce operations company connecting Africa’s
-                                                    brightest professionals with forward-thinking global companies.
-                                                    Beyond hiring, we provide the systems, physical infrastructure, and
-                                                    on-ground support teams need to perform, grow, and succeed. Our
-                                                    approach blends structured operations, human-centered management,
-                                                    and long-term workforce development. We don’t just staff teams — we
-                                                    build, manage, and deploy them for long-term roles or on-demand
-                                                    project delivery.</p>
+                                                    {{ __('We are a talent and workforce operations company connecting Africa’s brightest professionals with forward-thinking global companies. Beyond hiring, we provide the systems, physical infrastructure, and on-ground support teams need to perform, grow, and succeed. Our approach blends structured operations, human-centered management, and long-term workforce development. We don’t just staff teams — we build, manage, and deploy them for long-term roles or on-demand project delivery.') }}</p>
 
                                             </div>
                                             {{-- <div data-w-id="1f94b1e5-8fc4-f4ab-5f43-43c3a42180e0" style="opacity:0"
@@ -484,10 +454,10 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-image-wrapper akim-ceo"><img sizes="100vw"
                                                 srcset="/newonboarding/images/Akim.jpg 500w, /newonboarding/images/Akim.jpg 800w, /newonboarding/images/Akim.jpg 1080w, /newonboarding/images/Akim.jpg 1600w, /newonboarding/images/Akim.jpg 2000w, /newonboarding/images/Akim.jpg"
-                                                alt="Akim Bamidele Ismael, CEO of I&amp;M Limited" src="/newonboarding/images/Akim.jpg"
+                                                alt="{{ __('Akim Bamidele Ismael, CEO of I&M Limited') }}" src="/newonboarding/images/Akim.jpg"
                                                 loading="lazy" class="ui-feature-image" />
                                             <div class="akim-ceo__card">
-                                                <span class="akim-ceo__role"><span class="akim-ceo__dot"></span>Founder &amp; CEO</span>
+                                                {{-- <span class="akim-ceo__role"><span class="akim-ceo__dot"></span>{{ __('Founder & CEO') }}</span> --}}
                                                 <span class="akim-ceo__name">Akim Bamidele Ismael</span>
                                             </div>
                                         </div>
@@ -537,24 +507,10 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Story</div>
-                                                <h3> I&M Limited was born from lived experience.</h3>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Story') }}</div>
+                                                <h3> {{ __('I&M Limited was born from lived experience.') }}</h3>
                                                 <p class="ui-small-paragraph ui-feature-text">
-                                                    Some companies are born from theoretical market analysis.
-                                                    I&M Limited was born from lived experience.
-                                                    Founded by Akim Ismael, whose journey from Nigeria to Europe as a
-                                                    refugee revealed the transformative power of structure and access,
-                                                    I&M exists to address a simple truth: African talent has never
-                                                    lacked capability,
-                                                    only consistent access to opportunity and systems that support
-                                                    long-term growth. Rather than exporting people, we focus on building
-                                                    systems. We work directly with locally based professionals to create
-                                                    and manage stable, compliant,
-                                                    and reliable operational frameworks that allow talent to perform
-                                                    consistently in global environments. Today, I&M operates through an
-                                                    impact-driven model, helping companies build through teams in Africa
-                                                    that are not just hired, but supported and built to last;
-                                                    bridging the global talent gap between continents.</p>
+                                                    {{ __('Some companies are born from theoretical market analysis. I&M Limited was born from lived experience. Founded by Akim Ismael, whose journey from Nigeria to Europe as a refugee revealed the transformative power of structure and access, I&M exists to address a simple truth: African talent has never lacked capability, only consistent access to opportunity and systems that support long-term growth. Rather than exporting people, we focus on building systems. We work directly with locally based professionals to create and manage stable, compliant, and reliable operational frameworks that allow talent to perform consistently in global environments. Today, I&M operates through an impact-driven model, helping companies build through teams in Africa that are not just hired, but supported and built to last; bridging the global talent gap between continents.') }}</p>
 
                                             </div>
 
@@ -568,22 +524,16 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-image-wrapper"><img sizes="100vw"
                                                 srcset="/newonboarding/images/_BTP3957.jpg 500w, /newonboarding/images/_BTP3957.jpg 800w, /newonboarding/images/_BTP3957.jpg 1080w, /newonboarding/images/_BTP3957.jpg 1500w"
-                                                alt="Feature Image" src="/newonboarding/images/_BTP3957.jpg"
+                                                alt="{{ __('Feature Image') }}" src="/newonboarding/images/_BTP3957.jpg"
                                                 loading="lazy" class="ui-feature-image" /></div>
                                     </div>
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">OUR FOOTPRINT
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('OUR FOOTPRINT') }}
                                                 </div>
-                                                <h3>Nigeria is Africa’s most populous nation,</h3>
-                                                <p class="ui-small-paragraph">Nigeria is Africa’s most populous nation,
-                                                    home to over 200 million people and one of the youngest populations
-                                                    in the world. Lagos, where I&M operates from, is the country’s
-                                                    commercial centre, contributing approximately 30% of Nigeria’s GDP
-                                                    and serving as a gateway to international trade and innovation. We
-                                                    operate at the intersection of this demographic strength and global
-                                                    workforce demand.</p>
+                                                <h3>{{ __('Nigeria is Africa’s most populous nation,') }}</h3>
+                                                <p class="ui-small-paragraph">{{ __('Nigeria is Africa’s most populous nation, home to over 200 million people and one of the youngest populations in the world. Lagos, where I&M operates from, is the country’s commercial centre, contributing approximately 30% of Nigeria’s GDP and serving as a gateway to international trade and innovation. We operate at the intersection of this demographic strength and global workforce demand.') }}</p>
                                                 {{-- <div class="ui-feature-list-wrapper">
                                                     <div class="ui-feature-list-div">
                                                         <div class="ui-feature-icon w-embed"><svg viewBox="0 0 18 18"
@@ -639,17 +589,15 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-image-wrapper"><img sizes="100vw"
                                                 srcset="/newonboarding/images/feature3-p-500.webp 500w, /newonboarding/images/feature3-p-800.webp 800w, /newonboarding/images/feature3-p-1080.webp 1080w, /newonboarding/images/feature3.webp 1500w"
-                                                alt="Feature Image" src="/newonboarding/images/feature3.webp"
+                                                alt="{{ __('Feature Image') }}" src="/newonboarding/images/feature3.webp"
                                                 loading="lazy" class="ui-feature-image" /></div>
                                     </div>
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Purpose</div>
-                                                <h3>To unlock global opportunities</h3>
-                                                <p class="ui-small-paragraph">To unlock global opportunities for
-                                                    African professionals and deliver workforce solutions that reimagine
-                                                    business growth beyond borders.</p>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Purpose') }}</div>
+                                                <h3>{{ __('To unlock global opportunities') }}</h3>
+                                                <p class="ui-small-paragraph">{{ __('To unlock global opportunities for African professionals and deliver workforce solutions that reimagine business growth beyond borders.') }}</p>
 
                                             </div>
 
@@ -665,7 +613,7 @@
 
                                         <div class="ui-feature-image-wrapper"><img sizes="100vw"
                                                 srcset="/newonboarding/images/_BTP4097.jpg 500w, /newonboarding/images/_BTP4097.jpg 800w, /newonboarding/images/_BTP4097.jpg 1080w, /newonboarding/images/_BTP4097.jpg 1500w"
-                                                alt="Feature Image" src="/newonboarding/images/_BTP4097.jpg"
+                                                alt="{{ __('Feature Image') }}" src="/newonboarding/images/_BTP4097.jpg"
                                                 loading="lazy" class="ui-feature-image" /></div>
                                         {{-- <div class="ui-feature-image-wrapper"><img sizes="100vw"
                                                 srcset="images/_BTP4097.jpg 500w, images/_BTP4097.jpg 800w, images/_BTP4097.jpg 1080w, images/_BTP4097.jpg 1500w"
@@ -675,12 +623,10 @@
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Vision</div>
-                                                <h3>We see Africa as an established global hub for exceptional talent
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Vision') }}</div>
+                                                <h3>{{ __('We see Africa as an established global hub for exceptional talent') }}
                                                 </h3>
-                                                <p class="ui-small-paragraph">We see Africa as an established global
-                                                    hub for exceptional talent — advancing the future of work through
-                                                    innovation, inclusion, and integrity.</p>
+                                                <p class="ui-small-paragraph">{{ __('We see Africa as an established global hub for exceptional talent — advancing the future of work through innovation, inclusion, and integrity.') }}</p>
 
                                             </div>
 
@@ -695,13 +641,13 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-image-wrapper"><img sizes="100vw"
                                                 srcset="/newonboarding/images/feature3-p-500.webp 500w, /newonboarding/images/_BTP4119.jpg 800w, /newonboarding/images/_BTP4119.jpg 1080w, /newonboarding/images/_BTP4119.jpg 1500w"
-                                                alt="Feature Image" src="/newonboarding/images/_BTP4119.jpg"
+                                                alt="{{ __('Feature Image') }}" src="/newonboarding/images/_BTP4119.jpg"
                                                 loading="lazy" class="ui-feature-image" /></div>
                                     </div>
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Values</div>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Values') }}</div>
                                                 {{-- <h3>Advisory &amp; Retainer</h3>
                                                 <p class="ui-small-paragraph">Ongoing support for growing consulting
                                                     teams
@@ -715,9 +661,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Excellence:
-                                                            World-class standards, integrity, precision, and
-                                                            accountability in everything we deliver.</p>
+                                                            {{ __('Excellence: World-class standards, integrity, precision, and accountability in everything we deliver.') }}</p>
                                                     </div>
                                                     <div class="ui-feature-list-div">
                                                         <div class="ui-feature-icon w-embed"><svg viewBox="0 0 18 18"
@@ -727,9 +671,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Growth:
-                                                            Curiosity, adaptability, continuous learning, and innovation
-                                                            — for people and businesses.
+                                                            {{ __('Growth: Curiosity, adaptability, continuous learning, and innovation — for people and businesses.') }}
                                                         </p>
                                                     </div>
                                                     <div class="ui-feature-list-div">
@@ -740,9 +682,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Impact:
-                                                            Collaboration with purpose — creating real value for talent,
-                                                            clients, and communities.
+                                                            {{ __('Impact: Collaboration with purpose — creating real value for talent, clients, and communities.') }}
                                                         </p>
                                                     </div>
                                                 </div>
@@ -762,11 +702,11 @@
                     <div class="ui-results-heading-wrapper">
                         <h2 data-w-id="5c64bbf4-cf6b-4505-3dff-46fe4270c574" style="opacity:0"
                             class="ui-results-heading">
-                            What changes when your business finally clicks.</h2>
+                            {{ __('What changes when your business finally clicks.') }}</h2>
                         <div data-w-id="3c13078e-675e-de2e-8975-87f624b4be9a" style="opacity:0"
                             class="ui-button-div"><a data-wf--ui-button--variant="base"
                                 href="{{ route('new.book_a_call') }}" class="ui-button w-inline-block">
-                                <div>Book  a call</div>
+                                <div>{{ __('Book a call') }}</div>
                                 <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                         xmlns="http://www.w3.org/2000/svg">
                                         <path
@@ -780,27 +720,21 @@
                             class="ui-results-count-div">
                             <div class="ui-results-count-wrapper-div">
                                 <h3 class="count-text">2–3x</h3>
-                                <p class="ui-paragraph ui-results-count-paragraph">Average increase in qualified leads
-                                    for
-                                    clients who refine their positioning.</p>
+                                <p class="ui-paragraph ui-results-count-paragraph">{{ __('Average increase in qualified leads for clients who refine their positioning.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6006fb35-82bc-eded-cfc3-036e769da827" style="opacity:0"
                             class="ui-results-count-div">
                             <div class="ui-results-count-wrapper-div">
-                                <h3 class="count-text">6–12 weeks</h3>
-                                <p class="ui-paragraph ui-results-count-paragraph">Typical time to rebuild a clear,
-                                    scalable
-                                    service suite.</p>
+                                <h3 class="count-text">{{ __('6–12 weeks') }}</h3>
+                                <p class="ui-paragraph ui-results-count-paragraph">{{ __('Typical time to rebuild a clear, scalable service suite.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="9d0757c0-5d27-238e-bc7b-6db1e6302094" style="opacity:0"
                             class="ui-results-count-div">
                             <div class="ui-results-count-wrapper-div">
                                 <h3 class="count-text">90%+</h3>
-                                <p class="ui-paragraph ui-results-count-paragraph">Clients who report feeling more
-                                    confident
-                                    in their offer and sales process.</p>
+                                <p class="ui-paragraph ui-results-count-paragraph">{{ __('Clients who report feeling more confident in their offer and sales process.') }}</p>
                             </div>
                         </div>
                     </div>
@@ -811,7 +745,7 @@
 
 
             <div data-w-id="5dc269ba-0428-d668-4a37-50c2f4e322bb" style="opacity:0" class="ui-results-image-wrapper">
-                <img src="/newonboarding/images/af.png" loading="lazy" alt="Results Image"
+                <img src="/newonboarding/images/af.png" loading="lazy" alt="{{ __('Results Image') }}"
                     class="ui-results-image" />
             </div>
 
@@ -1006,14 +940,11 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div ui-center">
                         <div data-w-id="321efd36-9b79-f006-f275-ff7850502daf" style="opacity:0"
-                            class="ui-small-paragraph ui-orange-color-text">CLIENT SUCCESS STORIES</div>
+                            class="ui-small-paragraph ui-orange-color-text">{{ __('CLIENT SUCCESS STORIES') }}</div>
                         <h2 data-w-id="108616f8-a9c2-14e9-5792-2d24661e30b3" style="opacity:0"
-                            class="ui-testimonial-heading">Global Partnerships. Specialized Teams. Reliable Delivery.
+                            class="ui-testimonial-heading">{{ __('Global Partnerships. Specialized Teams. Reliable Delivery.') }}
                         </h2>
-                        <h5>At I&M Limited, we help international businesses strengthen their operations by providing
-                            skilled African professionals and managing dedicated teams aligned with their business
-                            needs. Our client partnerships demonstrate how the right talent and operational support can
-                            contribute to effective project delivery.</h5>
+                        <h5>{{ __('At I&M Limited, we help international businesses strengthen their operations by providing skilled African professionals and managing dedicated teams aligned with their business needs. Our client partnerships demonstrate how the right talent and operational support can contribute to effective project delivery.') }}</h5>
                     </div>
                     <div data-delay="4000" data-animation="slide" class="ui-testimonial-slider-wrapper w-slider"
                         data-autoplay="false" data-easing="ease" style="opacity:0" data-hide-arrows="false"
@@ -1042,24 +973,27 @@
                                             @endif
                                             <div class="ui-testimonial-user-div">
                                                 <div class="ui-large-paragraph">{{ $t?->name }}</div>
-                                                <div class="ui-small-paragraph">{{ $t?->title }}</div>
+                                                <div class="ui-small-paragraph">{{ \App\Services\ContentTranslator::text($t?->title) }}</div>
                                             </div>
                                         </div>
                                         @php
                                             // Split the testimony into sections: a short line with no closing
                                             // punctuation that is followed by more text is treated as a heading
                                             // (e.g. "Client Overview", "Client Value", "I&M's Solution").
-                                            $lines = array_values(array_filter(array_map('trim', preg_split('/\R/', trim($t?->testimony ?? ''))), 'strlen'));
+                                            // Headings are detected on the English text; the translated
+                                            // line (same position) is what gets displayed.
+                                            $lines = $t?->lines() ?? [];
+                                            $translatedLines = \App\Services\ContentTranslator::many($lines);
                                             $sections = [];
                                             foreach ($lines as $i => $line) {
                                                 $isHeading = isset($lines[$i + 1])
                                                     && count(preg_split('/\s+/', $line)) <= 5
                                                     && !preg_match('/[.!?:]$/', $line);
                                                 if ($isHeading || empty($sections)) {
-                                                    $sections[] = ['heading' => $isHeading ? $line : null, 'body' => []];
+                                                    $sections[] = ['heading' => $isHeading ? $translatedLines[$i] : null, 'body' => []];
                                                 }
                                                 if (!$isHeading) {
-                                                    $sections[count($sections) - 1]['body'][] = $line;
+                                                    $sections[count($sections) - 1]['body'][] = $translatedLines[$i];
                                                 }
                                             }
                                             $overview = implode(' ', $sections[0]['body'] ?? []);
@@ -1080,7 +1014,7 @@
                                                 </div>
                                                 <button type="button" class="ui-testimonial-read-more" aria-expanded="false"
                                                     aria-controls="testimony-more-{{ $t->id }}">
-                                                    <span>Read more</span> <i class="fas fa-chevron-down"></i>
+                                                    <span>{{ __('Read more') }}</span> <i class="fas fa-chevron-down"></i>
                                                 </button>
                                             @endif
                                         </div>
@@ -1148,20 +1082,18 @@
 
                             <div class="ui-common-div">
                                 <div data-w-id="aedcac68-4451-cfb1-ca74-728a8876ee13" style="opacity:0"
-                                    class="ui-small-paragraph ui-orange-color-text">FAQS</div>
+                                    class="ui-small-paragraph ui-orange-color-text">{{ __('FAQS') }}</div>
 
                                 <h2 data-w-id="8b977aa1-88c3-f58d-7f1b-2efc364f590c" style="opacity:0"
-                                    class="ui-faq-heading">Answers to common questions.</h2>
+                                    class="ui-faq-heading">{{ __('Answers to common questions.') }}</h2>
                             </div>
-                            <div id="google_translate_element" style="margin-left: 15px;"></div>
-
                             <div data-w-id="3c13078e-675e-de2e-8975-87f624b4be9a"
                                 style="opacity:0; margin-top: auto; align-self: flex-end;" class="ui-button-div">
 
                                 <a data-wf--ui-button--variant="base" href="#faq-8" id="faq-8-open"
                                     class="ui-button w-inline-block">
 
-                                    <div>Still have questions ?</div>
+                                    <div>{{ __('Still have questions ?') }}</div>
 
                                     <div class="ui-button-icon w-embed">
                                         <svg viewBox="0 0 18 18" fill="currentcolor"
@@ -1185,7 +1117,7 @@
                                             style="opacity:0"
                                             class="ui-faq-tab-detail-div w-inline-block w-tab-link w--current">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">What services does I&M provide?
+                                                <div class="ui-faq-tab-heading-text">{{ __('What services does I&M provide?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1195,20 +1127,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M help international businesses
-                                                    access qualified African professionals and build flexible, scalable
-                                                    teams aligned with their operational needs. We provide talent
-                                                    acquisition, outsourcing for departments- like Engineering,
-                                                    Technology, Data Entry, AI development etc., building teams,
-                                                    business operations and project support services.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('I&M help international businesses access qualified African professionals and build flexible, scalable teams aligned with their operational needs. We provide talent acquisition, outsourcing for departments- like Engineering, Technology, Data Entry, AI development etc., building teams, business operations and project support services.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 2" data-w-id="21b84df0-4063-7636-20e8-3308ece23361"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">How can I&M help my company enter
-                                                    Africa?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('How can I&M help my company enter Africa?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -1217,20 +1143,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M supports companies seeking to
-                                                    establish or expand their presence in Africa by providing access to
-                                                    qualified local talent, technical expertise, operational support and
-                                                    relevant business networks. We can assist with talent sourcing, team
-                                                    setup, project execution and operational coordination, depending on
-                                                    the client's requirements.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __("I&M supports companies seeking to establish or expand their presence in Africa by providing access to qualified local talent, technical expertise, operational support and relevant business networks. We can assist with talent sourcing, team setup, project execution and operational coordination, depending on the client's requirements.") }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 3" data-w-id="50f81d83-12db-f0a3-a34c-775463e6873f"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Which industries do you recruit
-                                                    for?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Which industries do you recruit for?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -1239,19 +1159,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">I&M supports recruitment across a
-                                                    range of technical and professional sectors, including engineering,
-                                                    technology, software development, AI, data, business operations and
-                                                    other specialized fields. Recruitment is based on the specific
-                                                    skills and workforce requirements of each client.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('I&M supports recruitment across a range of technical and professional sectors, including engineering, technology, software development, AI, data, business operations and other specialized fields. Recruitment is based on the specific skills and workforce requirements of each client.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 4" data-w-id="7732a049-f073-33d4-963c-ca829f346627"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M manage teams after
-                                                    recruitment?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M manage teams after recruitment?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -1260,19 +1175,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. Depending on the engagement
-                                                    model, I&M can provide ongoing team coordination, operational
-                                                    oversight, performance monitoring and client relationship support
-                                                    after talent placement. This enables clients to maintain a
-                                                    structured working relationship with their African teams while
-                                                    focusing on their core business.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. Depending on the engagement model, I&M can provide ongoing team coordination, operational oversight, performance monitoring and client relationship support after talent placement. This enables clients to maintain a structured working relationship with their African teams while focusing on their core business.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 5" data-w-id="3b054661-3d8c-ade1-3ef5-5b5d21ec6004"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M provide HR support?
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M provide HR support?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1282,19 +1192,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. I&M can provide HR and
-                                                    people-management support as part of a managed team or outsourcing
-                                                    arrangement. Depending on the engagement, this may include
-                                                    onboarding coordination, employee documentation, workforce
-                                                    administration, performance support and other agreed HR-related
-                                                    services.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. I&M can provide HR and people-management support as part of a managed team or outsourcing arrangement. Depending on the engagement, this may include onboarding coordination, employee documentation, workforce administration, performance support and other agreed HR-related services.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 6" data-w-id="ff0afbd6-7d7c-6d31-dfc3-1a3c1298d933"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">Can I&M provide workspace?</div>
+                                                <div class="ui-faq-tab-heading-text">{{ __('Can I&M provide workspace?') }}</div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <path
@@ -1303,17 +1208,14 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Yes. Where required, I&M can
-                                                    support clients with workspace and related operational
-                                                    infrastructure for teams based in Nigeria, subject to the size,
-                                                    location and requirements of the engagement.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Yes. Where required, I&M can support clients with workspace and related operational infrastructure for teams based in Nigeria, subject to the size, location and requirements of the engagement.') }}</p>
                                             </div>
                                         </a>
 
                                         <a data-w-tab="Faq 7" data-w-id="d6da806b-0b80-9e01-60d6-a0837ee4f5ba"
                                             style="opacity:0" class="ui-faq-tab-detail-div w-inline-block w-tab-link">
                                             <div class="ui-faq-tab-heading-div">
-                                                <div class="ui-faq-tab-heading-text">How do I get started?
+                                                <div class="ui-faq-tab-heading-text">{{ __('How do I get started?') }}
                                                 </div>
                                                 <div class="ui-faq-icon w-embed"><svg viewBox="0 0 18 22"
                                                         fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1323,12 +1225,7 @@
                                                     </svg></div>
                                             </div>
                                             <div style="height:0px" class="ui-faq-tab-info-div">
-                                                <p class="ui-paragraph ui-faq-text">Getting started is simple. Click
-                                                    “Book a Consultation” to select a convenient date and time for an
-                                                    initial discussion with the I&M team. During the consultation, we
-                                                    will understand your business needs, workforce or project
-                                                    requirements and determine the most suitable solution. We look
-                                                    forward to hearing from you.</p>
+                                                <p class="ui-paragraph ui-faq-text">{{ __('Getting started is simple. Click “Book a Consultation” to select a convenient date and time for an initial discussion with the I&M team. During the consultation, we will understand your business needs, workforce or project requirements and determine the most suitable solution. We look forward to hearing from you.') }}</p>
                                             </div>
                                         </a>
 
@@ -1337,7 +1234,7 @@
                                             <div id="faq-8-toggle" class="ui-faq-tab-heading-div" role="button"
                                                 tabindex="0" aria-expanded="false" aria-controls="faq-8-panel"
                                                 style="cursor:pointer">
-                                                <div class="ui-faq-tab-heading-text">Still have a question? Ask us.
+                                                <div class="ui-faq-tab-heading-text">{{ __('Still have a question? Ask us.') }}
                                                 </div>
                                                 <div id="faq-8-icon" class="ui-faq-icon w-embed"
                                                     style="transition:transform 400ms ease"><svg viewBox="0 0 18 22"
@@ -1358,14 +1255,14 @@
                                                         autocomplete="off" style="display:none">
 
                                                     <input class="ui-cta-input w-input" type="email" name="email"
-                                                        value="{{ old('email') }}" placeholder="YOUR EMAIL ADDRESS"
+                                                        value="{{ old('email') }}" placeholder="{{ __('YOUR EMAIL ADDRESS') }}"
                                                         maxlength="255" required style="padding:14px 16px">
                                                     @error('email')
                                                         <div class="ui-small-paragraph ui-orange-color-text">
                                                             {{ $message }}</div>
                                                     @enderror
 
-                                                    <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="YOUR QUESTION" required
+                                                    <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="{{ __('YOUR QUESTION') }}" required
                                                         style="height:auto;padding:14px 16px;resize:vertical">{{ old('message') }}</textarea>
                                                     @error('message')
                                                         <div class="ui-small-paragraph ui-orange-color-text">
@@ -1373,7 +1270,7 @@
                                                     @enderror
 
                                                     <input type="submit" class="ui-button w-button"
-                                                        value="Send Question" style="align-self:flex-start">
+                                                        value="{{ __('Send Question') }}" style="align-self:flex-start">
                                                 </form>
                                             </div>
                                         </div>
@@ -1533,7 +1430,7 @@
                     var open = button.getAttribute('aria-expanded') !== 'true';
                     panel.style.height = open ? panel.scrollHeight + 'px' : '0px';
                     button.setAttribute('aria-expanded', open);
-                    button.querySelector('span').textContent = open ? 'Read less' : 'Read more';
+                    button.querySelector('span').textContent = open ? @json(__('Read less')) : @json(__('Read more'));
                 });
             });
 

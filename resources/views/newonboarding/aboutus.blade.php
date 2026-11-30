@@ -14,12 +14,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">About us
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">{{ __('About us') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">We are Africa's talent workforce.</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __("We are Africa's talent workforce.") }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                               I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..</p>
+                               {{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..') }}</p>
                         </div>
                        
                     </div>
@@ -31,31 +31,30 @@
                     <div class="ui-common-div ui-center">
                         <h2 data-w-id="f7028ecb-5fc3-6e4b-df5a-e69e6f7625b7" style="opacity:0"
                             class="ui-feature-heading">
-                            The Future of Work Powered by African Talent.</h2>
+                            {{ __('The Future of Work Powered by African Talent.') }}</h2>
                         <p data-w-id="66d6136d-64a6-c038-4f74-d1ed93f5b873" style="opacity:0"
-                            class="ui-small-paragraph ui-feature-paragraph">I&M Limited: Redefining how global
-                            organizations discover, build, and work with exceptional talent across borders.</p>
+                            class="ui-small-paragraph ui-feature-paragraph">{{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders.') }}</p>
                     </div>
                     <div data-current="Tab 1" data-easing="ease" data-duration-in="300" data-duration-out="100"
                         class="ui-feature-tabs w-tabs">
                         <div data-w-id="9175098d-d0ac-7670-bd40-a73a414c1e76" style="opacity:0"
                             class="ui-feature-tabs-menu w-tab-menu"><a data-w-tab="Tab 1"
                                 class="ui-feature-tab-link w-inline-block w-tab-link w--current">
-                                <div>Who we are</div>
+                                <div>{{ __('Who we are') }}</div>
                             </a><a data-w-tab="Tab 2" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Story</div>
+                                <div>{{ __('Our Story') }}</div>
                             </a>
                             <a data-w-tab="Tab 3" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Footprint.</div>
+                                <div>{{ __('Our Footprint.') }}</div>
                             </a>
                             <a data-w-tab="Tab 4" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Purpose.</div>
+                                <div>{{ __('Our Purpose.') }}</div>
                             </a>
                             <a data-w-tab="Tab 5" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Vision.</div>
+                                <div>{{ __('Our Vision.') }}</div>
                             </a>
                             <a data-w-tab="Tab 6" class="ui-feature-tab-link w-inline-block w-tab-link">
-                                <div>Our Values.</div>
+                                <div>{{ __('Our Values.') }}</div>
                             </a>
                         </div>
                         <div class="ui-feature-tabs-content w-tab-content">
@@ -73,20 +72,13 @@
                                             <div class="ui-common-div">
                                                 <div data-w-id="3dbec8e4-cafc-e5d6-6337-729b8dff5e4c"
                                                     style="opacity:0" class="ui-small-paragraph ui-orange-color-text">
-                                                    Who we are ?</div>
+                                                    {{ __('Who we are ?') }}</div>
                                                 <h3 data-w-id="485dfd72-833a-f3de-b133-0950811c3f24"
                                                     style="opacity:0">
-                                                    We are Africa's talent and workforce operations company.</h3>
+                                                    {{ __("We are Africa's talent and workforce operations company.") }}</h3>
                                                 <p data-w-id="1725c29b-7317-8e4e-7591-74b4b8634c2f" style="opacity:0"
                                                     class="ui-small-paragraph">
-                                                    We are a talent and workforce operations company connecting Africa’s
-                                                    brightest professionals with forward-thinking global companies.
-                                                    Beyond hiring, we provide the systems, physical infrastructure, and
-                                                    on-ground support teams need to perform, grow, and succeed. Our
-                                                    approach blends structured operations, human-centered management,
-                                                    and long-term workforce development. We don’t just staff teams — we
-                                                    build, manage, and deploy them for long-term roles or on-demand
-                                                    project delivery.</p>
+                                                    {{ __('We are a talent and workforce operations company connecting Africa’s brightest professionals with forward-thinking global companies. Beyond hiring, we provide the systems, physical infrastructure, and on-ground support teams need to perform, grow, and succeed. Our approach blends structured operations, human-centered management, and long-term workforce development. We don’t just staff teams — we build, manage, and deploy them for long-term roles or on-demand project delivery.') }}</p>
 
                                             </div>
                                             {{-- <div data-w-id="1f94b1e5-8fc4-f4ab-5f43-43c3a42180e0" style="opacity:0"
@@ -121,24 +113,10 @@
                                         class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Story</div>
-                                                <h3> I&M Limited was born from lived experience.</h3>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Story') }}</div>
+                                                <h3> {{ __('I&M Limited was born from lived experience.') }}</h3>
                                                 <p class="ui-small-paragraph ui-feature-text">
-                                                    Some companies are born from theoretical market analysis.
-                                                    I&M Limited was born from lived experience.
-                                                    Founded by Akim Ismael, whose journey from Nigeria to Europe as a
-                                                    refugee revealed the transformative power of structure and access,
-                                                    I&M exists to address a simple truth: African talent has never
-                                                    lacked capability,
-                                                    only consistent access to opportunity and systems that support
-                                                    long-term growth. Rather than exporting people, we focus on building
-                                                    systems. We work directly with locally based professionals to create
-                                                    and manage stable, compliant,
-                                                    and reliable operational frameworks that allow talent to perform
-                                                    consistently in global environments. Today, I&M operates through an
-                                                    impact-driven model, helping companies build through teams in Africa
-                                                    that are not just hired, but supported and built to last;
-                                                    bridging the global talent gap between continents.</p>
+                                                    {{ __('Some companies are born from theoretical market analysis. I&M Limited was born from lived experience. Founded by Akim Ismael, whose journey from Nigeria to Europe as a refugee revealed the transformative power of structure and access, I&M exists to address a simple truth: African talent has never lacked capability, only consistent access to opportunity and systems that support long-term growth. Rather than exporting people, we focus on building systems. We work directly with locally based professionals to create and manage stable, compliant, and reliable operational frameworks that allow talent to perform consistently in global environments. Today, I&M operates through an impact-driven model, helping companies build through teams in Africa that are not just hired, but supported and built to last; bridging the global talent gap between continents.') }}</p>
 
                                             </div>
 
@@ -158,16 +136,10 @@
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">OUR FOOTPRINT
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('OUR FOOTPRINT') }}
                                                 </div>
-                                                <h3>Nigeria is Africa’s most populous nation,</h3>
-                                                <p class="ui-small-paragraph">Nigeria is Africa’s most populous nation,
-                                                    home to over 200 million people and one of the youngest populations
-                                                    in the world. Lagos, where I&M operates from, is the country’s
-                                                    commercial centre, contributing approximately 30% of Nigeria’s GDP
-                                                    and serving as a gateway to international trade and innovation. We
-                                                    operate at the intersection of this demographic strength and global
-                                                    workforce demand.</p>
+                                                <h3>{{ __('Nigeria is Africa’s most populous nation,') }}</h3>
+                                                <p class="ui-small-paragraph">{{ __('Nigeria is Africa’s most populous nation, home to over 200 million people and one of the youngest populations in the world. Lagos, where I&M operates from, is the country’s commercial centre, contributing approximately 30% of Nigeria’s GDP and serving as a gateway to international trade and innovation. We operate at the intersection of this demographic strength and global workforce demand.') }}</p>
                                                 {{-- <div class="ui-feature-list-wrapper">
                                                     <div class="ui-feature-list-div">
                                                         <div class="ui-feature-icon w-embed"><svg viewBox="0 0 18 18"
@@ -229,11 +201,9 @@
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Purpose</div>
-                                                <h3>To unlock global opportunities</h3>
-                                                <p class="ui-small-paragraph">To unlock global opportunities for
-                                                    African professionals and deliver workforce solutions that reimagine
-                                                    business growth beyond borders.</p>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Purpose') }}</div>
+                                                <h3>{{ __('To unlock global opportunities') }}</h3>
+                                                <p class="ui-small-paragraph">{{ __('To unlock global opportunities for African professionals and deliver workforce solutions that reimagine business growth beyond borders.') }}</p>
 
                                             </div>
 
@@ -259,12 +229,10 @@
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Vision</div>
-                                                <h3>We see Africa as an established global hub for exceptional talent
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Vision') }}</div>
+                                                <h3>{{ __('We see Africa as an established global hub for exceptional talent') }}
                                                 </h3>
-                                                <p class="ui-small-paragraph">We see Africa as an established global
-                                                    hub for exceptional talent — advancing the future of work through
-                                                    innovation, inclusion, and integrity.</p>
+                                                <p class="ui-small-paragraph">{{ __('We see Africa as an established global hub for exceptional talent — advancing the future of work through innovation, inclusion, and integrity.') }}</p>
 
                                             </div>
 
@@ -285,7 +253,7 @@
                                     <div class="ui-feature-div">
                                         <div class="ui-feature-wrapper-div">
                                             <div class="ui-common-div">
-                                                <div class="ui-small-paragraph ui-orange-color-text">Our Values</div>
+                                                <div class="ui-small-paragraph ui-orange-color-text">{{ __('Our Values') }}</div>
                                                 {{-- <h3>Advisory &amp; Retainer</h3>
                                                 <p class="ui-small-paragraph">Ongoing support for growing consulting
                                                     teams
@@ -299,9 +267,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Excellence:
-                                                            World-class standards, integrity, precision, and
-                                                            accountability in everything we deliver.</p>
+                                                            {{ __('Excellence: World-class standards, integrity, precision, and accountability in everything we deliver.') }}</p>
                                                     </div>
                                                     <div class="ui-feature-list-div">
                                                         <div class="ui-feature-icon w-embed"><svg viewBox="0 0 18 18"
@@ -311,9 +277,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Growth:
-                                                            Curiosity, adaptability, continuous learning, and innovation
-                                                            — for people and businesses.
+                                                            {{ __('Growth: Curiosity, adaptability, continuous learning, and innovation — for people and businesses.') }}
                                                         </p>
                                                     </div>
                                                     <div class="ui-feature-list-div">
@@ -324,9 +288,7 @@
                                                                     fill="#FF8640" />
                                                             </svg></div>
                                                         <p class="ui-paragraph">
-                                                            Impact:
-                                                            Collaboration with purpose — creating real value for talent,
-                                                            clients, and communities.
+                                                            {{ __('Impact: Collaboration with purpose — creating real value for talent, clients, and communities.') }}
                                                         </p>
                                                     </div>
                                                 </div>

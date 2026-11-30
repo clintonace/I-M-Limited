@@ -4,6 +4,7 @@ use App\Http\Controllers\AiProject\AiController;
 use App\Http\Controllers\AiProjectController;
 use App\Http\Controllers\CompanyController;
 use App\Http\Controllers\DashController;
+use App\Http\Controllers\LanguageController;
 use App\Http\Controllers\OnboardingController;
 use App\Http\Controllers\ProfileController;
 use App\Mail\CandidateConfirmationMail;
@@ -26,6 +27,9 @@ use Illuminate\Support\Facades\Http;
 | contains the "web" middleware group. Now create something great!
 |
 */
+
+// Website language switcher
+Route::get('/language/{locale}', [LanguageController::class, 'switch'])->name('language.switch');
 
 Route::view('/section', 'sect')->name('section');
 

@@ -16,32 +16,27 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">Stay
-                                Connected
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">{{ __('Stay Connected') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Stay sharp
-                                without
-                                the noise.</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('Stay sharp without the noise.') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                One short email per month with practical ideas on offers, pricing, and client
-                                experience. No
-                                spam, no fluff.</p>
+                                {{ __('One short email per month with practical ideas on offers, pricing, and client experience. No spam, no fluff.') }}</p>
                         </div>
                         <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a63" class="ui-cta-form-block w-form">
                             <form id="wf-form-Email-Form" name="wf-form-Email-Form" data-name="Email Form"
                                 method="get" class="ui-cta-form-div" data-wf-page-id="693310ec12ccb07495272b21"
                                 data-wf-element-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a64"><input
                                     class="ui-cta-input w-input" maxlength="256" name="Email-Field"
-                                    data-name="Email Field" placeholder="ENTER EMAIL ADDRESS" type="email"
+                                    data-name="Email Field" placeholder="{{ __('ENTER EMAIL ADDRESS') }}" type="email"
                                     id="Email-Field" required="" /><input type="submit"
                                     data-wait="Please wait..." class="ui-button w-button"
-                                    value="Join the Newsletter" /></form>
+                                    value="{{ __('Join the Newsletter') }}" /></form>
                             <div class="ui-success-message w-form-done">
-                                <div class="ui-small-paragraph">Thank you! Your submission has been received!</div>
+                                <div class="ui-small-paragraph">{{ __('Thank you! Your submission has been received!') }}</div>
                             </div>
                             <div class="w-form-fail">
-                                <div>Oops! Something went wrong while submitting the form.</div>
+                                <div>{{ __('Oops! Something went wrong while submitting the form.') }}</div>
                             </div>
                         </div>
                     </div>
@@ -56,12 +51,9 @@
                             <div class="ui-contact-wrapper-div">
                                 <div data-w-id="0618073a-11e3-4c98-ced6-4d6913b06b90" style="opacity:0"
                                     class="ui-common-div">
-                                    <div class="ui-small-paragraph ui-orange-color-text">CONTACT US</div>
-                                    <h2 class="ui-contact-heading">We’re here to help you move forward</h2>
-                                    <p class="ui-small-paragraph ui-contact-paragraph">Reach out to our team for
-                                        questions,
-                                        support, or guidance. We’ll get back to you with clear answers and next
-                                        steps.<br /><br />Every day, 9 AM–8 PM ET</p>
+                                    <div class="ui-small-paragraph ui-orange-color-text">{{ __('CONTACT US') }}</div>
+                                    <h2 class="ui-contact-heading">{{ __('We’re here to help you move forward') }}</h2>
+                                    <p class="ui-small-paragraph ui-contact-paragraph">{{ __('Reach out to our team for questions, support, or guidance. We’ll get back to you with clear answers and next steps.') }}<br /><br />{{ __('Every day, 9 AM–8 PM ET') }}</p>
                                 </div>
                                 <div data-w-id="cda9e9df-2475-7b5c-faad-acfcad7beff8" style="opacity:0"
                                     class="ui-contact-detail-div">
@@ -74,9 +66,9 @@
                                                         fill="white" />
                                                 </svg></div>
                                         </div>
-                                        <div class="ui-small-paragraph ui-contact-info-text">Phone support hours:
+                                        <div class="ui-small-paragraph ui-contact-info-text">{{ __('Phone support hours:') }}
                                         </div>
-                                        <div class="ui-paragraph">Toll-free: (123) 123-4567</div>
+                                        <div class="ui-paragraph">{{ __('Toll-free:') }} (123) 123-4567</div>
                                     </div>
                                     <div class="ui-contact-info-div">
                                         <div class="ui-contact-icon-box">
@@ -87,10 +79,9 @@
                                                         fill="white" />
                                                 </svg></div>
                                         </div>
-                                        <div class="ui-small-paragraph ui-contact-info-text">Replies within 2 business
-                                            days:
+                                        <div class="ui-small-paragraph ui-contact-info-text">{{ __('Replies within 2 business days:') }}
                                         </div>
-                                        <div class="ui-paragraph">Email Us at: support@name.com</div>
+                                        <div class="ui-paragraph">{{ __('Email Us at:') }} support@name.com</div>
                                     </div>
                                 </div>
                             </div>
@@ -107,37 +98,36 @@
                                                 maxlength="256" name="name" data-name="Name"
                                                 placeholder="Rohit" type="text" id="name" /><input
                                                 class="ui-input w-input" maxlength="256" name="email"
-                                                data-name="Email" placeholder="Email Address" type="email"
+                                                data-name="Email" placeholder="{{ __('Email Address') }}" type="email"
                                                 id="email" required="" /><input
                                                 class="ui-input w-node-b0aedaf5-67c9-7632-abdb-f20367399d2b-95272b21 w-input"
                                                 maxlength="256" name="Number" data-name="Number"
-                                                placeholder="Phone Number" type="text" id="Number" /><input
+                                                placeholder="{{ __('Phone Number') }}" type="text" id="Number" /><input
                                                 class="ui-input w-node-b20691c0-cdd9-501b-782e-d6e789f4283f-95272b21 w-input"
                                                 maxlength="256" name="Organization" data-name="Organization"
-                                                placeholder="Organization" type="text"
+                                                placeholder="{{ __('Organization') }}" type="text"
                                                 id="Organization" /><select id="General-inquiry"
                                                 name="General-inquiry" data-name="General inquiry"
-                                                aria-label="select Inquiry"
+                                                aria-label="{{ __('select Inquiry') }}"
                                                 class="ui-input w-node-_0b2d16cb-743c-44b8-7af1-c044c410868b-95272b21 w-select">
-                                                <option value="">Select Inquiry</option>
-                                                <option value="First">First choice</option>
-                                                <option value="Second">Second choice</option>
-                                                <option value="Third">Third choice</option>
+                                                <option value="">{{ __('Select Inquiry') }}</option>
+                                                <option value="First">{{ __('First choice') }}</option>
+                                                <option value="Second">{{ __('Second choice') }}</option>
+                                                <option value="Third">{{ __('Third choice') }}</option>
                                             </select>
                                             <textarea id="Message" name="Message" maxlength="5000" data-name="Message"
-                                                placeholder="Write your message here…"
+                                                placeholder="{{ __('Write your message here…') }}"
                                                 class="ui-input ui-textarea w-node-dee1d1b2-a0e5-c9e6-cc11-29a6174bf950-95272b21 w-input"></textarea>
                                         </div>
-                                        <div class="ui-small-paragraph">We only use your details to respond to your
-                                            request.
+                                        <div class="ui-small-paragraph">{{ __('We only use your details to respond to your request.') }}
                                         </div><input type="submit" data-wait="Please wait..."
-                                            class="ui-button w-button" value="SUBMIT A MESSAGE" />
+                                            class="ui-button w-button" value="{{ __('SUBMIT A MESSAGE') }}" />
                                     </form>
                                     <div class="ui-success-message w-form-done">
-                                        <div class="ui-paragraph">Thank you! Your submission has been received!</div>
+                                        <div class="ui-paragraph">{{ __('Thank you! Your submission has been received!') }}</div>
                                     </div>
                                     <div class="w-form-fail">
-                                        <div>Oops! Something went wrong while submitting the form.</div>
+                                        <div>{{ __('Oops! Something went wrong while submitting the form.') }}</div>
                                     </div>
                                 </div>
                             </div>

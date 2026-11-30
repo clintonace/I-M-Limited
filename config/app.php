@@ -84,6 +84,9 @@ return [
 
     'locale' => 'en',
 
+    // Languages offered in the website language switcher
+    'available_locales' => ['en', 'de', 'fr', 'es'],
+
     /*
     |--------------------------------------------------------------------------
     | Application Fallback Locale

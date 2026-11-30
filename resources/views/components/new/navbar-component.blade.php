@@ -2,28 +2,6 @@
 
 
 <style>
-    /* Hide Google's default translation UI */
-    .goog-te-banner-frame,
-    .goog-te-balloon-frame,
-    #goog-gt-tt,
-    .goog-tooltip {
-        display: none !important;
-    }
-
-    body {
-        top: 0 !important;
-    }
-
-    /* Hide Google Translate branding text */
-    .goog-logo-link,
-    .goog-te-gadget span {
-        display: none !important;
-    }
-
-    .goog-te-gadget {
-        font-size: 0 !important;
-    }
-
     /* Language dropdown */
     .language-switcher {
         position: relative;
@@ -59,46 +37,20 @@
         color: #fff;
     }
 
+    /* The language currently in use */
+    .language-dropdown a[aria-current="true"] {
+        color: #E94E1B;
+    }
 
-/* Hide the Google Translate top banner */
-iframe.goog-te-banner-frame,
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-.VIpgJd-ZVi9od-ORHb-OEVmcd,
-.VIpgJd-ZVi9od-aZ2wEe-wOHmyf,
-body > .skiptranslate {
-    display: none !important;
-    visibility: hidden !important;
-    height: 0 !important;
-}
-
-/* Remove the space Google adds above the page */
-html,
-body {
-    top: 0 !important;
-    margin-top: 0 !important;
-    position: static !important;
-}
-
-/* Hide Google's tooltip and branding */
-#goog-gt-tt,
-.goog-tooltip,
-.goog-tooltip:hover,
-.goog-logo-link,
-.goog-te-gadget span {
-    display: none !important;
-}
+    .language-dropdown a[aria-current="true"]:hover {
+        color: #fff;
+    }
 
 /* Highlight the menu link for the current page, same as its hover state */
 .ui-menu-div .ui-menu-text-link.w--current {
     color: var(--color--orange);
     background-position: 0%;
     padding-left: 30px;
-}
-
-/* Keep your custom language selector visible */
-#google_translate_element {
-    display: none !important;
 }
 
 </style>
@@ -118,36 +70,24 @@ body {
                 <div class="ui-header-button-div">
                     <div class="language-switcher">
                         <button type="button" class="ui-button w-inline-block" id="languageToggle">
-                            <span id="currentLanguage">EN</span>
+                            <span id="currentLanguage">{{ strtoupper(app()->getLocale()) }}</span>
                             <span class="ui-button-icon">▼</span>
                         </button>
 
                         <div class="language-dropdown" id="languageDropdown">
-                            <a href="#" onclick="changeLanguage('en'); return false;">
-                                English
-                            </a>
-                            
-                            <a href="#" onclick="changeLanguage('de'); return false;">
-                                Deutsch
-                            </a>
-
-                            <a href="#" onclick="changeLanguage('es'); return false;">
-                                Español
-                            </a>
-
-                            <a href="#" onclick="changeLanguage('fr'); return false;">
-                                Français
-                            </a>
+                            @foreach (['en' => 'English', 'de' => 'Deutsch', 'es' => 'Español', 'fr' => 'Français'] as $code => $name)
+                                <a href="{{ route('language.switch', $code) }}" lang="{{ $code }}"
+                                    @if (app()->getLocale() === $code) aria-current="true" @endif>
+                                    {{ $name }}
+                                </a>
+                            @endforeach
                         </div>
                     </div>
                 </div>
 
-                <!-- Google Translate element -->
-                <div id="google_translate_element" style="display:none;"></div>
-
                 <div class="ui-header-button-div"><a data-wf--ui-button--variant="base" href="{{ route('new.book_a_call') }}" target="_blank"
                         class="ui-button w-inline-block">
-                        <div>BOOK A CALL</div>
+                        <div>{{ __('BOOK A CALL') }}</div>
                         <div class="ui-button-icon w-embed">
                             <svg viewBox="0 0 18 18" fill="currentcolor"
                                 xmlns="http://www.w3.org/2000/svg">
@@ -162,7 +102,7 @@ body {
                     class="w-dropdown">
                     <div class="ui-menu-toggle-button w-dropdown-toggle">
                         <div class="ui-menu-toggle-div">
-                            <div>MENU</div>
+                            <div>{{ __('MENU') }}</div>
                             <div data-is-ix2-target="1" class="ui-menu-toggle"
                                 data-w-id="cf061741-f82a-bb9f-9da3-562405bfe526" data-animation-type="lottie"
                                 data-src="/newonboarding/js/menu-toggle.json" data-loop="0" data-direction="1"
@@ -175,13 +115,13 @@ body {
                             
                             @php
                                 $menuLinks = [
-                                    'welcome' => 'Home',
-                                    'new.aboutus' => 'About us',
-                                    'new.services' => 'Featured services',
-                                    'new.faqs' => 'FAQs',
-                                    'new.how-it-works' => 'How it Works',
-                                    'register' => 'Talent Register',
-                                    'login' => 'Talent Login',
+                                    'welcome' => __('Home'),
+                                    'new.aboutus' => __('About us'),
+                                    'new.services' => __('Featured services'),
+                                    'new.faqs' => __('FAQs'),
+                                    'new.how-it-works' => __('How it Works'),
+                                    'register' => __('Talent Register'),
+                                    'login' => __('Talent Login'),
                                 ];
                             @endphp
 

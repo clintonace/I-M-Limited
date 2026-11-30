@@ -14,12 +14,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">Featured services
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph">{{ __('Featured services') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Our services speak for themselves</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('Our services speak for themselves') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                Africa is waiting for you, speak with our consultants and get started.</p>
+                                {{ __('Africa is waiting for you, speak with our consultants and get started.') }}</p>
                         </div>
                        
                     </div>
@@ -30,13 +30,12 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div ui-center">
                         <h2 data-w-id="e20e8425-5d7e-567c-a084-29472ebbb681" style="opacity:0"
-                            class="ui-who-we-help-heading">What we offer</h2>
+                            class="ui-who-we-help-heading">{{ __('What we offer') }}</h2>
                         <p data-w-id="c4eae758-2210-69fc-77e5-69f0111787f3" style="opacity:0"
-                            class="ui-small-paragraph ui-who-we-help-paragraph">Streamline your job search journey with
-                            our simple and efficient process tailored to your needs and experience.</p>
+                            class="ui-small-paragraph ui-who-we-help-paragraph">{{ __('Streamline your job search journey with our simple and efficient process tailored to your needs and experience.') }}</p>
                     </div>
                     <div class="ui-common-div ui-center ui-services-group-heading">
-                        <h3 class="ui-h4-heading">Services for Clients</h3>
+                        <h3 class="ui-h4-heading">{{ __('Services for Clients') }}</h3>
                     </div>
                     <div class="w-layout-grid ui-who-we-help-grid ui-services-grid">
                         <div data-w-id="d33d2a28-60fa-1b5f-fce8-9c57627454f8" style="opacity:0"
@@ -44,8 +43,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-user-check"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Talent Acquisition &amp; Recruitment</h3>
-                                <p class="ui-small-paragraph">We source, screen, and connect businesses with qualified African professionals who match their specific role requirements and workforce needs.</p>
+                                <h3 class="ui-h4-heading">{{ __('Talent Acquisition & Recruitment') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We source, screen, and connect businesses with qualified African professionals who match their specific role requirements and workforce needs.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="cae166b3-b3f0-b950-6cb1-6acd5ddef6f0" style="opacity:0"
@@ -53,8 +52,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-users"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Dedicated Teams &amp; Outsourcing</h3>
-                                <p class="ui-small-paragraph">We provide dedicated professionals and outsourced teams to support ongoing business operations, project delivery, and workforce expansion.</p>
+                                <h3 class="ui-h4-heading">{{ __('Dedicated Teams & Outsourcing') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We provide dedicated professionals and outsourced teams to support ongoing business operations, project delivery, and workforce expansion.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -62,8 +61,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-clipboard-list"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">HR &amp; Workforce Management</h3>
-                                <p class="ui-small-paragraph">We support workforce administration through onboarding coordination, employee documentation, leave and attendance records, and performance reporting.</p>
+                                <h3 class="ui-h4-heading">{{ __('HR & Workforce Management') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We support workforce administration through onboarding coordination, employee documentation, leave and attendance records, and performance reporting.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="d33d2a28-60fa-1b5f-fce8-9c57627454f8" style="opacity:0"
@@ -71,8 +70,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-money-check-alt"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Payroll Support</h3>
-                                <p class="ui-small-paragraph">We assist with organizing payroll information, maintaining payroll records, and checking payroll inputs to support accurate payroll processing.</p>
+                                <h3 class="ui-h4-heading">{{ __('Payroll Support') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We assist with organizing payroll information, maintaining payroll records, and checking payroll inputs to support accurate payroll processing.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="cae166b3-b3f0-b950-6cb1-6acd5ddef6f0" style="opacity:0"
@@ -80,8 +79,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-globe-africa"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Market Entry &amp; Operational Support</h3>
-                                <p class="ui-small-paragraph">We help businesses explore African markets through access to local talent, workforce solutions, and agreed operational coordination.</p>
+                                <h3 class="ui-h4-heading">{{ __('Market Entry & Operational Support') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We help businesses explore African markets through access to local talent, workforce solutions, and agreed operational coordination.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -89,13 +88,13 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-building"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Workspace &amp; Infrastructure Support</h3>
-                                <p class="ui-small-paragraph">We offer workspace and related operational support in Nigeria, subject to availability and the specific requirements of the engagement.</p>
+                                <h3 class="ui-h4-heading">{{ __('Workspace & Infrastructure Support') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We offer workspace and related operational support in Nigeria, subject to availability and the specific requirements of the engagement.') }}</p>
                             </div>
                         </div>
                     </div>
                     <div class="ui-common-div ui-center ui-services-group-heading">
-                        <h3 class="ui-h4-heading">Services for Talents</h3>
+                        <h3 class="ui-h4-heading">{{ __('Services for Talents') }}</h3>
                     </div>
                     <div class="w-layout-grid ui-who-we-help-grid ui-services-grid">
                         <div data-w-id="d33d2a28-60fa-1b5f-fce8-9c57627454f8" style="opacity:0"
@@ -103,8 +102,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-id-card"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Talent Network Registration</h3>
-                                <p class="ui-small-paragraph">Professionals can create a profile showcasing their CV, qualifications, skills, experience, and career interests for consideration against suitable opportunities.</p>
+                                <h3 class="ui-h4-heading">{{ __('Talent Network Registration') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Professionals can create a profile showcasing their CV, qualifications, skills, experience, and career interests for consideration against suitable opportunities.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="cae166b3-b3f0-b950-6cb1-6acd5ddef6f0" style="opacity:0"
@@ -112,8 +111,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-briefcase"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Access to Career Opportunities</h3>
-                                <p class="ui-small-paragraph">We connect talent with relevant job openings and project opportunities across engineering, technology, AI, data operations, and other professional fields, depending on availability.</p>
+                                <h3 class="ui-h4-heading">{{ __('Access to Career Opportunities') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We connect talent with relevant job openings and project opportunities across engineering, technology, AI, data operations, and other professional fields, depending on availability.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -121,8 +120,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-globe"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">International Project Exposure</h3>
-                                <p class="ui-small-paragraph">We provide access to potential opportunities involving international businesses, allowing professionals to contribute their skills to cross-border projects where suitable.</p>
+                                <h3 class="ui-h4-heading">{{ __('International Project Exposure') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We provide access to potential opportunities involving international businesses, allowing professionals to contribute their skills to cross-border projects where suitable.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="d33d2a28-60fa-1b5f-fce8-9c57627454f8" style="opacity:0"
@@ -130,8 +129,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-exchange-alt"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Skills &amp; Opportunity Matching</h3>
-                                <p class="ui-small-paragraph">We review professional profiles against relevant role requirements to identify potential matches based on experience, technical capabilities, and career interests.</p>
+                                <h3 class="ui-h4-heading">{{ __('Skills & Opportunity Matching') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We review professional profiles against relevant role requirements to identify potential matches based on experience, technical capabilities, and career interests.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="cae166b3-b3f0-b950-6cb1-6acd5ddef6f0" style="opacity:0"
@@ -139,8 +138,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-lightbulb"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Career Insights &amp; Updates</h3>
-                                <p class="ui-small-paragraph">We share relevant career information, professional insights, and opportunity updates to help talents stay informed about developments within their fields.</p>
+                                <h3 class="ui-h4-heading">{{ __('Career Insights & Updates') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('We share relevant career information, professional insights, and opportunity updates to help talents stay informed about developments within their fields.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="6c885c60-1887-9e2f-1e3f-96faac98dfaa" style="opacity:0"
@@ -148,8 +147,8 @@
                             <div class="ui-who-we-help-card">
                                 <div class="ui-who-we-help-icon w-embed"><i class="fas fa-laptop-house"
                                         style="font-size: 28px; color: white;"></i></div>
-                                <h3 class="ui-h4-heading">Work Arrangement Preferences</h3>
-                                <p class="ui-small-paragraph">Talents can indicate their preferred remote, hybrid, or on-site arrangements so their preferences can be considered when matching them with available roles.</p>
+                                <h3 class="ui-h4-heading">{{ __('Work Arrangement Preferences') }}</h3>
+                                <p class="ui-small-paragraph">{{ __('Talents can indicate their preferred remote, hybrid, or on-site arrangements so their preferences can be considered when matching them with available roles.') }}</p>
                             </div>
                         </div>
                     </div>
@@ -158,7 +157,7 @@
 
                         <a data-wf--ui-button--variant="white-button" href="{{route('register')}}"
                             class="ui-button w-variant-af344089-583b-0e21-33a0-1a8ce564655b w-inline-block">
-                            <div>Sign-up </div>
+                            <div>{{ __('Sign-up') }} </div>
                             <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path
@@ -169,7 +168,7 @@
 
                         <a data-wf--ui-button--variant="dark-button" href="{{route('login')}}"
                             class="ui-button w-variant-4e9afd4f-476d-d61c-257a-41833666d6a1 w-inline-block">
-                            <div>Login</div>
+                            <div>{{ __('Login') }}</div>
                             <div class="ui-button-icon w-embed"><svg viewBox="0 0 18 18" fill="currentcolor"
                                     xmlns="http://www.w3.org/2000/svg">
                                     <path

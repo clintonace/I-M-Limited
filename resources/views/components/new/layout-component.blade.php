@@ -1,5 +1,5 @@
 <!DOCTYPE html><!-- Handled by Exflow.site -->
-<html data-wf-page="693310ec12ccb07495272b21" data-wf-site="693310ec12ccb07495272b22" lang="en">
+<html data-wf-page="693310ec12ccb07495272b21" data-wf-site="693310ec12ccb07495272b22" lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 
 <x-new.head-component />
 

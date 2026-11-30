@@ -14,12 +14,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> How it works
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> {{ __('How it works') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">We take you by the hand.</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('We take you by the hand.') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                               I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..</p>
+                               {{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..') }}</p>
                         </div>
                        
                     </div>
@@ -30,72 +30,65 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div">
                         <div data-w-id="20d2ff2f-4de7-4fae-8d63-89bd8095befc" style="opacity:0"
-                            class="ui-small-paragraph ui-orange-color-text">For companies</div>
+                            class="ui-small-paragraph ui-orange-color-text">{{ __('For companies') }}</div>
                         <h2 data-w-id="396e1b92-7c5b-ff95-0f46-f30921a874d1" style="opacity:0" class="ui-step-heading">
-                            Build Your Global Team With Confidence..</h2>
+                            {{ __('Build Your Global Team With Confidence..') }}</h2>
                     </div>
                     <div data-w-id="92dbff0d-5ce6-8eb0-ef3c-1c37c778841a" class="w-layout-grid ui-step-grid">
                         <div data-w-id="fcda76c2-7102-d7b6-9d1c-7c57626a2874" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="18c01609-e522-89f2-5b84-20b700cc3ab0"
-                                        class="ui-paragraph ui-step-count-text">STEP 01</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 01') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ddeae719-eb54-3806-b8a0-9d220fea74bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Quick Intro Call</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We understand your current offer,
-                                    challenges, and goals. No pitch, just clarity.</p>
+                                <h3 class="ui-h4-heading">{{ __('Quick Intro Call') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We understand your current offer, challenges, and goals. No pitch, just clarity.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b6" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b9"
-                                        class="ui-paragraph ui-step-count-text">STEP 02</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 02') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Audit &amp; Roadmap</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We review your offers, pricing,
-                                    website, and
-                                    client journey, then design a practical plan.</p>
+                                <h3 class="ui-h4-heading">{{ __('Audit & Roadmap') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We review your offers, pricing, website, and client journey, then design a practical plan.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20156" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20159"
-                                        class="ui-paragraph ui-step-count-text">STEP 03</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 03') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd2015c" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Tailored Solutions</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Our audit, we customize strategies to
-                                    align
-                                    with your objectives and market needs.</p>
+                                <h3 class="ui-h4-heading">{{ __('Tailored Solutions') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Our audit, we customize strategies to align with your objectives and market needs.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348cde" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce1"
-                                        class="ui-paragraph ui-step-count-text">STEP 04</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 04') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce4" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Review &amp; Next Steps</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">We capture wins, systemize what works,
-                                    and
-                                    decide if continued advisory makes sense.</p>
+                                <h3 class="ui-h4-heading">{{ __('Review & Next Steps') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('We capture wins, systemize what works, and decide if continued advisory makes sense.') }}</p>
                             </div>
                         </div>
                     </div>
@@ -106,65 +99,65 @@
                 <div class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-common-div">
                         <div data-w-id="20d2ff2f-4de7-4fae-8d63-89bd8095befc" style="opacity:0"
-                            class="ui-small-paragraph ui-orange-color-text">For Talents</div>
+                            class="ui-small-paragraph ui-orange-color-text">{{ __('For Talents') }}</div>
                         <h2 data-w-id="396e1b92-7c5b-ff95-0f46-f30921a874d1" style="opacity:0" class="ui-step-heading">
-                            Build Your Global Portfolio.</h2>
+                            {{ __('Build Your Global Portfolio.') }}</h2>
                     </div>
                     <div data-w-id="92dbff0d-5ce6-8eb0-ef3c-1c37c778841a" class="w-layout-grid ui-step-grid">
                         <div data-w-id="fcda76c2-7102-d7b6-9d1c-7c57626a2874" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="18c01609-e522-89f2-5b84-20b700cc3ab0"
-                                        class="ui-paragraph ui-step-count-text">STEP 01</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 01') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ddeae719-eb54-3806-b8a0-9d220fea74bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Register</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Give your onboarding details and prefered user access to our platforms.</p>
+                                <h3 class="ui-h4-heading">{{ __('Register') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Give your onboarding details and prefered user access to our platforms.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b6" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087b9"
-                                        class="ui-paragraph ui-step-count-text">STEP 02</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 02') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="63eb72b8-1b63-0ba1-f814-fa98687087bc" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Profile Update</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Fill up your profile with your educational, work and bio data for you account to be activated.</p>
+                                <h3 class="ui-h4-heading">{{ __('Profile Update') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Fill up your profile with your educational, work and bio data for you account to be activated.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20156" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd20159"
-                                        class="ui-paragraph ui-step-count-text">STEP 03</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 03') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="92298fc6-72e4-0a12-8253-0c959fd2015c" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Verify</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Look through you uploaded files and filled up details as this will be presented to offering companies.</p>
+                                <h3 class="ui-h4-heading">{{ __('Verify') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Look through you uploaded files and filled up details as this will be presented to offering companies.') }}</p>
                             </div>
                         </div>
                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348cde" style="opacity:0" class="ui-step-div">
                             <div class="ui-step-card">
                                 <div class="ui-step-count-div">
                                     <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce1"
-                                        class="ui-paragraph ui-step-count-text">STEP 04</div>
+                                        class="ui-paragraph ui-step-count-text">{{ __('STEP 04') }}</div>
                                     <div class="ui-step-line-div">
                                         <div data-w-id="ab6e817a-fb02-2fe0-39c4-ee970d348ce4" class="ui-step-line">
                                         </div>
                                     </div>
                                 </div>
-                                <h3 class="ui-h4-heading">Engagement</h3>
-                                <p class="ui-small-paragraph ui-step-paragraph">Now your all done, sit back and wait for an engagement with our admin and finally a company.</p>
+                                <h3 class="ui-h4-heading">{{ __('Engagement') }}</h3>
+                                <p class="ui-small-paragraph ui-step-paragraph">{{ __('Now your all done, sit back and wait for an engagement with our admin and finally a company.') }}</p>
                             </div>
                         </div>
                     </div>

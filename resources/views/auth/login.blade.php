@@ -17,13 +17,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> Login to your account
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> {{ __('Login to your account') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Welcome back! Your details are waiting</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('Welcome back! Your details are waiting') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                I&M Limited: Redefining how global organizations discover, build, and work with
-                                exceptional talent across borders..</p>
+                                {{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..') }}</p>
                         </div>
 
                     </div>
@@ -42,8 +41,8 @@
                             <div class="ui-contact-wrapper-div">
                                 <div data-w-id="0618073a-11e3-4c98-ced6-4d6913b06b90" style="opacity:0"
                                     class="ui-common-div">
-                                    <div class="ui-small-paragraph ui-orange-color-text">Welcome Back!</div>
-                                    <h2 class="ui-contact-heading">LOGIN <i class="fa fa-arrow-right"></i></h2>
+                                    <div class="ui-small-paragraph ui-orange-color-text">{{ __('Welcome Back!') }}</div>
+                                    <h2 class="ui-contact-heading">{{ __('LOGIN') }} <i class="fa fa-arrow-right"></i></h2>
                                     {{-- <p class="ui-small-paragraph ui-contact-paragraph">Reach out to our team for questions,
                                     support, or guidance. We’ll get back to you with clear answers and next
                                     steps.<br /><br />Every day, 9 AM–8 PM ET</p> --}}
@@ -91,18 +90,17 @@
 
                                             <input
                                                 class="ui-input w-node-b0aedaf5-67c9-7632-abdb-f20367399d2b-95272b21 w-input"
-                                                name="email" data-name="Number" placeholder="Enter email"
+                                                name="email" data-name="Number" placeholder="{{ __('Enter email') }}"
                                                 type="email" />
 
                                             <input
                                                 class="ui-input w-node-b20691c0-cdd9-501b-782e-d6e789f4283f-95272b21 w-input"
                                                 maxlength="256" name="password" data-name="Password"
-                                                placeholder="Password" type="password" id="password" />
+                                                placeholder="{{ __('Password') }}" type="password" id="password" />
 
 
                                         </div>
-                                        <div class="ui-small-paragraph">We only use your details to respond to your
-                                            request.
+                                        <div class="ui-small-paragraph">{{ __('We only use your details to respond to your request.') }}
                                         </div>
 
                                         <div
@@ -116,13 +114,13 @@
                                                     cursor:pointer;">
                                                 <input type="checkbox" name="remember" value="1"
                                                     style="accent-color:#cf4c00;">
-                                                Remember me
+                                                {{ __('Remember me') }}
                                             </label>
 
                                             <a href="{{ route('password.request') }}"
                                                 style="color:#cf4c00; text-decoration:none;
                                                 font-size:14px;">
-                                                Forgot password?
+                                                {{ __('Forgot password?') }}
                                             </a>
 
                                         </div>
@@ -139,23 +137,23 @@
 
                                         <button type="submit"
                                             style="width: 100%; height: 48px; margin-top: 24px; border: none; border-radius: 8px; background: #cf4c00; color: #000; font-size: 13px; font-weight: 700; letter-spacing: 1px; cursor: pointer;">
-                                            LOGIN <span style="margin-left: 8px;">&#8594;</span>
+                                            {{ __('LOGIN') }} <span style="margin-left: 8px;">&#8594;</span>
                                         </button>
 
                                         <div class="ui-small-paragraph" style="text-align:center; margin-top:20px;">
-                                            Don't have an account?
+                                            {{ __("Don't have an account?") }}
                                             <a href="{{ route('register') }}"
                                                 style="color:#cf4c00; text-decoration:none;">
-                                                Register
+                                                {{ __('Register') }}
                                             </a>
                                         </div>
 
                                     </form>
                                     <div class="ui-success-message w-form-done">
-                                        <div class="ui-paragraph">Thank you! Your submission has been received!</div>
+                                        <div class="ui-paragraph">{{ __('Thank you! Your submission has been received!') }}</div>
                                     </div>
                                     <div class="w-form-fail">
-                                        <div>Oops! Something went wrong while submitting the form.</div>
+                                        <div>{{ __('Oops! Something went wrong while submitting the form.') }}</div>
                                     </div>
                                 </div>
                             </div>

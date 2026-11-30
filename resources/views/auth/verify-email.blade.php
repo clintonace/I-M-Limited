@@ -137,13 +137,12 @@
                 <div style="padding-top:100px" class="w-layout-blockcontainer ui-container w-container">
                     <div class="ui-cta-wrapper">
                         <div class="ui-common-div">
-                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> Verify email
+                            <div data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5d" class="ui-small-paragraph"> {{ __('Verify email') }}
                             </div>
-                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">Thanks for signing up! Enter the code we sent to finish registering.</h1>
+                            <h1 data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a5f" class="ui-cta-heading">{{ __('Thanks for signing up! Enter the code we sent to finish registering.') }}</h1>
                             <p data-w-id="54e15092-f59e-a7ab-09a2-0ea5bc4a1a61"
                                 class="ui-small-paragraph ui-cta-paragraph">
-                                I&M Limited: Redefining how global organizations discover, build, and work with
-                                exceptional talent across borders..</p>
+                                {{ __('I&M Limited: Redefining how global organizations discover, build, and work with exceptional talent across borders..') }}</p>
                         </div>
 
                     </div>
@@ -157,8 +156,8 @@
                             <div class="ui-contact-wrapper-div">
                                 <div data-w-id="0618073a-11e3-4c98-ced6-4d6913b06b90" style="opacity:0"
                                     class="ui-common-div">
-                                    <div class="ui-small-paragraph ui-orange-color-text">Welcome!</div>
-                                    <h2 class="ui-contact-heading">VERIFY EMAIL <i class="fa fa-arrow-right"></i></h2>
+                                    <div class="ui-small-paragraph ui-orange-color-text">{{ __('Welcome!') }}</div>
+                                    <h2 class="ui-contact-heading">{{ __('VERIFY EMAIL') }} <i class="fa fa-arrow-right"></i></h2>
                                 </div>
                             </div>
                         </div>
@@ -179,17 +178,17 @@
                                             <input
                                                 class="ui-input w-node-b0aedaf5-67c9-7632-abdb-f20367399d2b-95272b21 w-input"
                                                 type="text" name="code" maxlength="5" inputmode="numeric" pattern="[0-9]{5}"
-                                                placeholder="Enter 5-digit code" required autofocus
+                                                placeholder="{{ __('Enter 5-digit code') }}" required autofocus
                                                 style="text-align:center; letter-spacing:8px; font-size:22px;" />
                                             <x-input-error :messages="$errors->all()" class="mt-2" />
 
                                         </div>
-                                        <div class="ui-small-paragraph">Enter the 5-digit verification code we sent to your email address.
+                                        <div class="ui-small-paragraph">{{ __('Enter the 5-digit verification code we sent to your email address.') }}
                                         </div>
 
                                         <button type="submit"
                                             style="width: 100%; height: 48px; margin-top: 24px; border: none; border-radius: 8px; background: #cf4c00; color: #000; font-size: 13px; font-weight: 700; letter-spacing: 1px; cursor: pointer;">
-                                            Verify Email <span style="margin-left: 8px;">&#8594;</span>
+                                            {{ __('Verify Email') }} <span style="margin-left: 8px;">&#8594;</span>
                                         </button>
 
                                     </form>
@@ -199,7 +198,7 @@
 
                                         <button type="submit"
                                             style="width: 100%; height: 48px; margin-top: 16px; border: 1px solid #cf4c00; border-radius: 8px; background: transparent; color: #cf4c00; font-size: 13px; font-weight: 700; letter-spacing: 1px; cursor: pointer;">
-                                            Resend Verification Code
+                                            {{ __('Resend Verification Code') }}
                                         </button>
                                     </form>
 
@@ -207,18 +206,18 @@
                                         style="text-align:center; margin-top:20px;">
                                         @csrf
 
-                                        Wrong account?
+                                        {{ __('Wrong account?') }}
                                         <button type="submit"
                                             style="background:none; border:none; padding:0; color:#cf4c00; cursor:pointer;">
-                                            Logout
+                                            {{ __('Logout') }}
                                         </button>
                                     </form>
 
                                     <div class="ui-success-message w-form-done">
-                                        <div class="ui-paragraph">Thank you! Your submission has been received!</div>
+                                        <div class="ui-paragraph">{{ __('Thank you! Your submission has been received!') }}</div>
                                     </div>
                                     <div class="w-form-fail">
-                                        <div>Oops! Something went wrong while submitting the form.</div>
+                                        <div>{{ __('Oops! Something went wrong while submitting the form.') }}</div>
                                     </div>
                                 </div>
                             </div>
