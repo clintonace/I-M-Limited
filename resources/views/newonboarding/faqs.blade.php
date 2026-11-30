@@ -126,8 +126,15 @@
                         </div>
                         <div class="ui-faq-div">
                             <div class="ui-faq-wrapper">
+                                <div class="faq-audience-switch" role="tablist" aria-label="{{ __('Choose FAQ type') }}">
+                                    <button type="button" role="tab" class="ui-button faq-audience-btn is-active"
+                                        data-audience="clients" aria-selected="true">{{ __('For Businesses') }}</button>
+                                    <button type="button" role="tab" class="ui-button faq-audience-btn"
+                                        data-audience="talent" aria-selected="false">{{ __('For Talent') }}</button>
+                                </div>
+
                                 <div data-current="Faq 1" data-easing="ease" data-duration-in="400"
-                                    data-duration-out="400" class="ui-faq-tabs-wrapper w-tabs">
+                                    data-duration-out="400" class="ui-faq-tabs-wrapper w-tabs" data-faq-list="clients">
                                     <div class="ui-faq-tab-div w-tab-menu">
 
                                         <a data-w-tab="Faq 1" data-w-id="21b84df0-4063-7636-20e8-3308ece23358"
@@ -246,48 +253,6 @@
                                             </div>
                                         </a>
 
-                                        <div data-w-tab="Faq 8" id="faq-8" class="ui-faq-tab-detail-div">
-                                            <div id="faq-8-toggle" class="ui-faq-tab-heading-div" role="button"
-                                                tabindex="0" aria-expanded="false" aria-controls="faq-8-panel"
-                                                style="cursor:pointer">
-                                                <div class="ui-faq-tab-heading-text">{{ __('Still have a question? Ask us.') }}
-                                                </div>
-                                                <div id="faq-8-icon" class="ui-faq-icon w-embed"
-                                                    style="transition:transform 400ms ease"><svg viewBox="0 0 18 22"
-                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <path
-                                                            d="M17.7801 6.34492C17.4868 6.05169 17.0128 6.05169 16.7196 6.34492L8.99997 14.0645L1.28039 6.34492C0.987157 6.05169 0.513156 6.05169 0.219924 6.34492C-0.073308 6.63816 -0.073308 7.11216 0.219924 7.40539L8.46976 15.6552C8.61601 15.8015 8.80799 15.875 9.00001 15.875C9.19203 15.875 9.38401 15.8015 9.53026 15.6552L17.7801 7.40539C18.0733 7.11216 18.0733 6.63816 17.7801 6.34492Z"
-                                                            fill="white" />
-                                                    </svg></div>
-                                            </div>
-                                            <div id="faq-8-panel" style="height:0px;transition:height 400ms ease"
-                                                class="ui-faq-tab-info-div">
-                                                <form action="{{ route('new.faq.mail') }}" method="POST"
-                                                    class="ui-cta-form-div" style="padding-top:16px">
-                                                    @csrf
-                                                    <input type="hidden" name="name" value="FAQ Visitor">
-                                                    <input type="hidden" name="subject" value="FAQ Question">
-                                                    <input type="text" name="website" tabindex="-1"
-                                                        autocomplete="off" style="display:none">
-
-                                                    <input class="ui-cta-input w-input" type="email" name="email"
-                                                        value="{{ old('email') }}" placeholder="{{ __('YOUR EMAIL ADDRESS') }}"
-                                                        maxlength="255" required style="padding:14px 16px">
-                                                    @error('email')
-                                                        <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
-                                                    @enderror
-
-                                                    <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="{{ __('YOUR QUESTION') }}"
-                                                        required style="height:auto;padding:14px 16px;resize:vertical">{{ old('message') }}</textarea>
-                                                    @error('message')
-                                                        <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
-                                                    @enderror
-
-                                                    <input type="submit" class="ui-button w-button"
-                                                        value="{{ __('Send Question') }}" style="align-self:flex-start">
-                                                </form>
-                                            </div>
-                                        </div>
                                     </div>
                                     <div class="ui-display-none w-tab-content">
                                         <div data-w-tab="Faq 1" class="w-tab-pane w--tab-active"></div>
@@ -299,6 +264,85 @@
                                         <div data-w-tab="Faq 7" class="w-tab-pane"></div>
                                     </div>
                                 </div>
+
+                                {{-- FAQs for professionals joining the I&M Talent Network --}}
+                                @php
+                                    $talentFaqs = [
+                                        [__('How do I join I&M?'), __('Click “Talent Register” in the menu and complete the registration form with your professional details, skills and experience.')],
+                                        [__('Is registration free?'), __('Yes. Registration on the I&M Talent Network is free.')],
+                                        [__('How do I apply?'), __('Complete your talent profile, upload your CV and submit your application for review. Qualified profiles will be considered for relevant opportunities.')],
+                                        [__('What roles does I&M recruit for?'), __('I&M recruits for roles across engineering, technology, software development, AI, data, business operations and other specialised fields, based on the requirements of each client.')],
+                                        [__('How will I know when opportunities are available?'), __('When a suitable opportunity becomes available, I&M will contact you based on the skills, experience and preferences provided in your profile.')],
+                                        [__('Can I apply for remote roles?'), __("Yes. Qualified professionals may be considered for remote opportunities where the client's role and engagement structure support remote work.")],
+                                    ];
+                                @endphp
+                                <div class="ui-faq-tab-div" data-faq-list="talent" style="display:none">
+                                    @foreach ($talentFaqs as [$question, $answer])
+                                        <div class="ui-faq-tab-detail-div faq-item">
+                                            <div class="ui-faq-tab-heading-div faq-toggle" role="button" tabindex="0"
+                                                aria-expanded="false" style="cursor:pointer">
+                                                <div class="ui-faq-tab-heading-text">{{ $question }}</div>
+                                                <div class="ui-faq-icon w-embed faq-icon"
+                                                    style="transition:transform 400ms ease"><svg viewBox="0 0 18 22"
+                                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M17.7801 6.34492C17.4868 6.05169 17.0128 6.05169 16.7196 6.34492L8.99997 14.0645L1.28039 6.34492C0.987157 6.05169 0.513156 6.05169 0.219924 6.34492C-0.073308 6.63816 -0.073308 7.11216 0.219924 7.40539L8.46976 15.6552C8.61601 15.8015 8.80799 15.875 9.00001 15.875C9.19203 15.875 9.38401 15.8015 9.53026 15.6552L17.7801 7.40539C18.0733 7.11216 18.0733 6.63816 17.7801 6.34492Z"
+                                                            fill="white" />
+                                                    </svg></div>
+                                            </div>
+                                            <div class="ui-faq-tab-info-div faq-panel"
+                                                style="height:0px;transition:height 400ms ease">
+                                                <p class="ui-paragraph ui-faq-text">{{ $answer }}</p>
+                                            </div>
+                                        </div>
+                                    @endforeach
+                                </div>
+
+                                {{-- Shown under both lists so businesses and talent can ask a question --}}
+                                <div class="ui-faq-tab-div" style="margin-top:var(--_spacing---spacing--space-xl)">
+                                    <div id="faq-8" class="ui-faq-tab-detail-div faq-item">
+                                        <div id="faq-8-toggle" class="ui-faq-tab-heading-div faq-toggle" role="button"
+                                            tabindex="0" aria-expanded="false" aria-controls="faq-8-panel"
+                                            style="cursor:pointer">
+                                            <div class="ui-faq-tab-heading-text">{{ __('Still have a question? Ask us.') }}
+                                            </div>
+                                            <div id="faq-8-icon" class="ui-faq-icon w-embed faq-icon"
+                                                style="transition:transform 400ms ease"><svg viewBox="0 0 18 22"
+                                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M17.7801 6.34492C17.4868 6.05169 17.0128 6.05169 16.7196 6.34492L8.99997 14.0645L1.28039 6.34492C0.987157 6.05169 0.513156 6.05169 0.219924 6.34492C-0.073308 6.63816 -0.073308 7.11216 0.219924 7.40539L8.46976 15.6552C8.61601 15.8015 8.80799 15.875 9.00001 15.875C9.19203 15.875 9.38401 15.8015 9.53026 15.6552L17.7801 7.40539C18.0733 7.11216 18.0733 6.63816 17.7801 6.34492Z"
+                                                        fill="white" />
+                                                </svg></div>
+                                        </div>
+                                        <div id="faq-8-panel" style="height:0px;transition:height 400ms ease"
+                                            class="ui-faq-tab-info-div faq-panel">
+                                            <form action="{{ route('new.faq.mail') }}" method="POST"
+                                                class="ui-cta-form-div" style="padding-top:16px">
+                                                @csrf
+                                                <input type="hidden" name="name" value="FAQ Visitor">
+                                                <input type="hidden" name="subject" value="FAQ Question">
+                                                <input type="text" name="website" tabindex="-1"
+                                                    autocomplete="off" style="display:none">
+
+                                                <input class="ui-cta-input w-input" type="email" name="email"
+                                                    value="{{ old('email') }}" placeholder="{{ __('YOUR EMAIL ADDRESS') }}"
+                                                    maxlength="255" required style="padding:14px 16px">
+                                                @error('email')
+                                                    <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
+                                                @enderror
+
+                                                <textarea class="ui-cta-input w-input" name="message" rows="4" placeholder="{{ __('YOUR QUESTION') }}"
+                                                    required style="height:auto;padding:14px 16px;resize:vertical">{{ old('message') }}</textarea>
+                                                @error('message')
+                                                    <div class="ui-small-paragraph ui-orange-color-text">{{ $message }}</div>
+                                                @enderror
+
+                                                <input type="submit" class="ui-button w-button"
+                                                    value="{{ __('Send Question') }}" style="align-self:flex-start">
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -307,53 +351,120 @@
 
         </main>
 
+        <style>
+            .faq-audience-switch {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+                margin-bottom: var(--_spacing---spacing--space-xl);
+            }
+
+            .faq-audience-btn {
+                border: 1px solid transparent;
+                font-family: inherit;
+                cursor: pointer;
+            }
+
+            /* The audience that is not currently shown */
+            .faq-audience-btn:not(.is-active) {
+                background-color: transparent;
+                color: var(--color--white);
+                border-color: var(--color--white-200);
+            }
+
+            .faq-audience-btn:not(.is-active):hover {
+                background-color: var(--color--white);
+                color: var(--color--gray-800);
+            }
+        </style>
+
         <script>
             (function () {
-                var item = document.getElementById('faq-8');
-                var toggle = document.getElementById('faq-8-toggle');
-                var panel = document.getElementById('faq-8-panel');
-                var icon = document.getElementById('faq-8-icon');
+                var items = document.querySelectorAll('.faq-item');
 
-                function setOpen(open) {
+                function isOpen(item) {
+                    return item.querySelector('.faq-toggle').getAttribute('aria-expanded') === 'true';
+                }
+
+                function setOpen(item, open) {
+                    var panel = item.querySelector('.faq-panel');
                     panel.style.height = open ? panel.scrollHeight + 'px' : '0px';
-                    icon.style.transform = open ? 'rotate(180deg)' : '';
-                    toggle.setAttribute('aria-expanded', open);
+                    item.querySelector('.faq-icon').style.transform = open ? 'rotate(180deg)' : '';
+                    item.querySelector('.faq-toggle').setAttribute('aria-expanded', open);
                 }
 
-                function isOpen() {
-                    return toggle.getAttribute('aria-expanded') === 'true';
-                }
-
-                toggle.addEventListener('click', function () {
-                    setOpen(!isOpen());
-                });
-                toggle.addEventListener('keydown', function (e) {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        setOpen(!isOpen());
+                function refit(item) {
+                    if (isOpen(item)) {
+                        var panel = item.querySelector('.faq-panel');
+                        panel.style.height = panel.scrollHeight + 'px';
                     }
+                }
+
+                // Open one item and close the others in the same list (like the business FAQs)
+                function toggleItem(item) {
+                    var open = !isOpen(item);
+                    if (open) {
+                        item.parentElement.querySelectorAll('.faq-item').forEach(function (other) {
+                            if (other !== item && isOpen(other)) setOpen(other, false);
+                        });
+                    }
+                    setOpen(item, open);
+                }
+
+                // Open/close for the talent FAQs and the "Ask us" item
+                items.forEach(function (item) {
+                    var toggle = item.querySelector('.faq-toggle');
+
+                    toggle.addEventListener('click', function () {
+                        toggleItem(item);
+                    });
+                    toggle.addEventListener('keydown', function (e) {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            toggleItem(item);
+                        }
+                    });
                 });
+
+                // Switch between the Businesses and Talent FAQ lists
+                var buttons = document.querySelectorAll('.faq-audience-btn');
+                buttons.forEach(function (button) {
+                    button.addEventListener('click', function () {
+                        buttons.forEach(function (b) {
+                            var active = b === button;
+                            b.classList.toggle('is-active', active);
+                            b.setAttribute('aria-selected', active);
+                        });
+                        document.querySelectorAll('[data-faq-list]').forEach(function (list) {
+                            list.style.display = list.dataset.faqList === button.dataset.audience ? '' : 'none';
+                        });
+                    });
+                });
+
+                // "Still have questions?" button opens the question form
+                var askItem = document.getElementById('faq-8');
+                var askPanel = askItem.querySelector('.faq-panel');
 
                 document.getElementById('faq-8-open').addEventListener('click', function (e) {
                     e.preventDefault();
-                    setOpen(true);
-                    item.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    setOpen(askItem, true);
+                    askItem.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     setTimeout(function () {
-                        panel.querySelector('input[name="email"]').focus({ preventScroll: true });
+                        askPanel.querySelector('input[name="email"]').focus({ preventScroll: true });
                     }, 400);
                 });
 
-                // Keep the panel's height in step with resizing (e.g. textarea drag, viewport change)
+                // Keep open panels' height in step with resizing (e.g. textarea drag, viewport change)
                 window.addEventListener('resize', function () {
-                    if (isOpen()) panel.style.height = panel.scrollHeight + 'px';
+                    items.forEach(refit);
                 });
-                panel.querySelector('textarea').addEventListener('mouseup', function () {
-                    if (isOpen()) panel.style.height = panel.scrollHeight + 'px';
+                askPanel.querySelector('textarea').addEventListener('mouseup', function () {
+                    refit(askItem);
                 });
 
                 @if ($errors->hasAny(['email', 'message']))
-                    setOpen(true);
-                    item.scrollIntoView({ block: 'center' });
+                    setOpen(askItem, true);
+                    askItem.scrollIntoView({ block: 'center' });
                 @endif
             })();
         </script>
